@@ -208,7 +208,7 @@
     "deck": {
       "system_manual": {
         "title": "MANUEL SYSTÈME DÉTECTÉ",
-        "message": "Avant de lancer votre première cassette, je vous recommande de lire le MANUEL D'UTILISATION.\n\nIl couvre tout — du scan de votre appareil à la navigation dans les archives jusqu'au matériel avancé.\n\nCela prend moins de 2 minutes pour être parfaitement opérationnel.",
+        "message": "Envie de tirer le meilleur de votre platine ? Jetez un œil au MANUEL D'UTILISATION.\n\nIl couvre les modes de lecture (SHUF & Q), les Smart Mixes, les mixtapes personnalisées, la zone de quarantaine et bien plus.\n\nMoins de 2 minutes de lecture — et toujours accessible depuis les Paramètres.",
         "open_manual": "OUVRIR LE MANUEL",
         "skip": "PASSER"
       },
