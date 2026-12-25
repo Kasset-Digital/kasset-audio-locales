@@ -208,7 +208,7 @@
     "deck": {
       "system_manual": {
         "title": "SYSTEMHANDBUCH ERKANNT",
-        "message": "Bevor du deine erste Kassette abspielst, empfehle ich einen Blick ins BENUTZERHANDBUCH.\n\nEs erklärt alles — vom Scannen deines Geräts über die Archivnavigation bis hin zum Freischalten erweiterter Hardware.\n\nEs dauert weniger als 2 Minuten und macht dich sofort startklar.",
+        "message": "Du willst das Beste aus deinem Deck herausholen? Wirf einen kurzen Blick ins BENUTZERHANDBUCH.\n\nEs erklärt Wiedergabemodi (SHUF & Q), Smart Mixes, eigene Mixtapes, die Quarantäne-Zone und mehr.\n\nDauert weniger als 2 Minuten — und ist jederzeit in den Einstellungen zu finden.",
         "open_manual": "HANDBUCH ÖFFNEN",
         "skip": "ÜBERSPRINGEN"
       },
