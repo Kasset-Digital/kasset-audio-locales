@@ -47,6 +47,15 @@
         "subtitle": "LIFETIME PRO मॉड्यूल इंस्टॉल करें",
         "badge": "LIFETIME PRO"
       },
+      "community": {
+        "title": "📡 कम्युनिटी और सपोर्ट",
+        "subtitle": "Kasset Digital से जुड़ें या हमारी सपोर्ट टीम से संपर्क करें।",
+        "reddit": "REDDIT",
+        "youtube": "YOUTUBE",
+        "instagram": "INSTAGRAM",
+        "facebook": "FACEBOOK",
+        "support": "सपोर्ट"
+      },
       "chassis": {
         "title": "📟 हार्डवेयर डेक चेसिस",
         "subtitle": "ऐतिहासिक हार्डवेयर मानकों से मेल खाने के लिए एक्टिव मैग्नेटिक हेड और लेजर पिकअप स्वैप करें।"
@@ -562,6 +571,8 @@
         "youtube_sub": "रोमांचक वीडियो कहानियां और श्रृंखला",
         "ig_title": "Kasset Digital इंस्टाग्राम",
         "ig_sub": "@kassetdigital को फॉलो करें",
+        "fb_title": "Kasset Digital फेसबुक",
+        "fb_sub": "हमें फेसबुक पर फॉलो करें",
         "reddit_title": "Kasset Digital सबरेडिट",
         "reddit_sub": "r/KassetDigital समुदाय से जुड़ें!",
         "kofi_title": "डेवलपर का समर्थन करें",
