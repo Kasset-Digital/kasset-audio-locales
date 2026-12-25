@@ -47,6 +47,15 @@
         "subtitle": "INSTALLER LE MODULE PRO À VIE",
         "badge": "PRO À VIE"
       },
+      "community": {
+        "title": "📡 COMMUNAUTÉ & SUPPORT",
+        "subtitle": "Rejoignez Kasset Digital ou contactez notre assistance.",
+        "reddit": "REDDIT",
+        "youtube": "YOUTUBE",
+        "instagram": "INSTAGRAM",
+        "facebook": "FACEBOOK",
+        "support": "SUPPORT"
+      },
       "chassis": {
         "title": "📟 CHÂSSIS DE PLATINE MATÉRIEL",
         "subtitle": "Changez les têtes magnétiques et blocs optiques selon les standards matériels historiques."
@@ -562,6 +571,8 @@
         "youtube_sub": "Histoires vidéo immersives et séries",
         "ig_title": "Instagram Kasset Digital",
         "ig_sub": "Suivre @kassetdigital",
+        "fb_title": "Facebook Kasset Digital",
+        "fb_sub": "Suivez-nous sur Facebook",
         "reddit_title": "Subreddit Kasset Digital",
         "reddit_sub": "r/KassetDigital Rejoignez la communauté !",
         "kofi_title": "Soutenir le développeur",
