@@ -47,6 +47,15 @@
         "subtitle": "LIFETIME-PRO-MODUL INSTALLIEREN",
         "badge": "LIFETIME PRO"
       },
+      "community": {
+        "title": "📡 COMMUNITY & SUPPORT",
+        "subtitle": "Verbinde dich mit Kasset Digital oder kontaktiere unseren Support.",
+        "reddit": "REDDIT",
+        "youtube": "YOUTUBE",
+        "instagram": "INSTAGRAM",
+        "facebook": "FACEBOOK",
+        "support": "SUPPORT"
+      },
       "chassis": {
         "title": "📟 HARDWARE-DECK-CHASSIS",
         "subtitle": "Tausche Magnettonköpfe und Laserabtaster passend zu historischen Hardware-Standards."
@@ -562,6 +571,8 @@
         "youtube_sub": "Immersive Videostories und Serien",
         "ig_title": "Kasset Digital Instagram",
         "ig_sub": "Folge @kassetdigital",
+        "fb_title": "Kasset Digital Facebook",
+        "fb_sub": "Folge uns auf Facebook",
         "reddit_title": "Kasset Digital Subreddit",
         "reddit_sub": "r/KassetDigital Tritt der Community bei!",
         "kofi_title": "Entwickler unterstützen",
