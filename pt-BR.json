@@ -1,0 +1,886 @@
+{
+  "iap": {
+    "already_owned_msg": "Já comprado. Toque em Restaurar Compras para desbloquear seu conteúdo.",
+    "delayed_verification_msg": "Verificação atrasada pelo servidor. Cobranças não confirmadas são tratadas automaticamente conforme a política de reembolso da loja, ou toque em Restaurar Compras mais tarde."
+  },
+  "screens": {
+    "marketplace": {
+      "title": "LOJA DE TEMAS",
+      "subtitle": "Estética de nível sinal",
+      "offline_banner": "📡 OFFLINE — SEUS TEMAS ADQUIRIDOS",
+      "connecting": "CONECTANDO À LOJA...",
+      "empty": "Nenhum tema disponível.",
+      "owned": "ADQUIRIDO",
+      "theme_unlocked_title": "TEMA DESBLOQUEADO",
+      "theme_unlocked_msg": "{{label}} agora está disponível offline.",
+      "purchase_failed_title": "FALHA NA COMPRA",
+      "purchase_failed_msg": "Não foi possível verificar a compra",
+      "feature_color_profile": "• Inclui perfil de cores completo",
+      "feature_offline": "• Disponível offline após o desbloqueio",
+      "feature_hardware": "• Compatível com todas as skins de hardware",
+      "unlock_theme_cta": "DESBLOQUEAR ESTE TEMA · ",
+      "retry": "TENTAR NOVAMENTE",
+      "refresh_catalog": "ATUALIZAR CATÁLOGO",
+      "owned_badge": "✓ ADQUIRIDO",
+      "apply_theme": "APLICAR TEMA",
+      "high_contrast": {
+        "title": "ALTO CONTRASTE ATIVO",
+        "message": "A interface de Alto Contraste está ativada para acessibilidade, substituindo as cores do tema personalizado. Deseja desativar o Modo de Alto Contraste para ver este tema?",
+        "confirm": "DESATIVAR E APLICAR"
+      },
+      "theme_applied_title": "TEMA APLICADO",
+      "theme_applied_msg": "{{label}} agora está ativo.",
+      "theme_needs_restore": "Os dados do tema precisam ser restaurados. Toque abaixo para baixá-los.",
+      "restore_purchase": "RESTAURAR COMPRA",
+      "restored_title": "RESTAURADO",
+      "restored_msg": "{{label}} está pronto para aplicar.",
+      "restored_msg_plural": "Seus temas estão prontos para aplicar.",
+      "no_purchase_found": "Nenhuma compra correspondente encontrada.",
+      "restore_failed": "Falha ao restaurar. Tente novamente.",
+      "purchase_pending": "Seu pagamento está pendente. Ativaremos seu tema assim que for confirmado."
+    },
+    "settings": {
+      "title": "CONFIGURAÇÕES DO SISTEMA E CHASSI",
+      "subtitle": "CONFIG. DO DIRETÓRIO KASSET",
+      "pro_expansion": {
+        "title": "SLOT DE EXPANSÃO PRO",
+        "subtitle": "INSTALAR MÓDULO LIFETIME PRO",
+        "badge": "LIFETIME PRO"
+      },
+      "community": {
+        "title": "📡 COMUNIDADE E SUPORTE",
+        "subtitle": "Conecte-se com a Kasset Digital ou fale com nossa equipe de suporte.",
+        "reddit": "REDDIT",
+        "youtube": "YOUTUBE",
+        "instagram": "INSTAGRAM",
+        "facebook": "FACEBOOK",
+        "support": "SUPORTE"
+      },
+      "chassis": {
+        "title": "📟 CHASSI DO DECK DE HARDWARE",
+        "subtitle": "Troque o cabeçote magnético ativo e os leitores a laser para corresponder aos padrões históricos de hardware."
+      },
+      "themes": {
+        "title": "🎨 TEMAS VISUAIS",
+        "subtitle": "Personalize a estética do aplicativo e o estilo do hardware.",
+        "failed_sync_pro": "FALHA AO SINCRONIZAR CATÁLOGO PRO",
+        "tap_to_retry": "TOQUE PARA TENTAR NOVAMENTE",
+        "offline": "OFFLINE",
+        "load_pro": "CONECTE-SE PARA VER TEMAS PRO",
+        "restore_pro": "CONECTE-SE PARA RESTAURAR TEMAS",
+        "marketplace": "🛒 LOJA DE TEMAS"
+      },
+      "dashboard": {
+        "title": "🔆 MODO PAINEL / MESA",
+        "subtitle": "Impede que a tela desligue enquanto o Modo Imersivo estiver ativo."
+      },
+      "focus": {
+        "title": "🔇 MODO FOCO (NÃO PERTURBE)",
+        "subtitle": "Vou silenciar todas as interrupções externas enquanto a fita estiver rodando. Só você e a música."
+      },
+      "quarantine": {
+        "title": "☣️ ZONA DE QUARENTENA",
+        "subtitle": "Gerencie faixas censuradas e pastas indesejadas interceptadas automaticamente da sua biblioteca principal.",
+        "inspect": "INSPECIONAR",
+        "unlock_prompt": "Desbloquear Zona de Quarentena",
+        "cancel": "Cancelar",
+        "fallback_prompt": "Usar PIN do dispositivo"
+      },
+      "archive": {
+        "title": "☁️ ARQUIVO REMOTO",
+        "subtitle": "Faça backup seguro do seu status Pro, emblemas conquistados, skins desbloqueadas e preferências no Google Drive.",
+        "store": "SALVAR ARQUIVO",
+        "load": "CARREGAR ARQUIVO",
+        "locating": "> LOCALIZANDO NÚCLEO DE MEMÓRIA...",
+        "uploading": "> ENVIANDO DADOS DO NÚCLEO...",
+        "upload_complete": "> ENVIO CONCLUÍDO.",
+        "downloading": "> BAIXANDO DADOS DO NÚCLEO...",
+        "restore_complete": "> RESTAURAÇÃO CONCLUÍDA.",
+        "error": "> ERRO: ",
+        "loader_uploading": "ENVIANDO PARA A NUVEM",
+        "loader_restoring": "RESTAURANDO DA NUVEM",
+        "loader_wiping": "LIMPANDO BANCO DE DADOS",
+        "uplink_error": "Link indisponível. Não foi possível conectar ao arquivo na nuvem.",
+        "error_generic": "> ERRO: FALHA NA SINCRONIZAÇÃO NA NUVEM",
+        "error_cancelled": "> ABORTADO: O login foi cancelado.",
+        "error_in_progress": "> OCUPADO: Login já em andamento. Aguarde.",
+        "error_no_backup": "> NENHUM BACKUP ENCONTRADO: Nada salvo no seu arquivo na nuvem ainda.",
+        "error_decryption": "> FALHA NA DESCRIPTOGRAFIA: O backup pode pertencer a outra conta.",
+        "error_no_user": "> ERRO DE AUTENTICAÇÃO: Não foi possível identificar o usuário conectado.",
+        "midflight_error": "Link interrompido durante a transmissão. Processo abortado. Nenhum dado foi corrompido.",
+        "disclaimer": "Nota: As compras do Pro e de Temas estão vinculadas permanentemente à sua conta do Google Play Store, e não ao arquivo de backup. Você pode salvar este backup com segurança em qualquer conta Google.",
+        "restore_success": "Arquivo restaurado com sucesso."
+      },
+      "catalog": {
+        "title": "🛍️ EQUIPAMENTOS E HARDWARE KASSET",
+        "subtitle": "Equipamentos de áudio retrô selecionados, produtos físicos e acessórios recomendados por nós.",
+        "browse": "EXPLORAR"
+      },
+      "power": {
+        "title": "🔋 MATRIZ DE ENERGIA",
+        "subtitle": "Calibre os limites de execução com base nos níveis atuais da bateria e no consumo mecânico ativo de cada época do deck.",
+        "ac_plugged": "CONECTADO À TOMADA",
+        "feedback": "FEEDBACK DE ENERGIA",
+        "infinite": "ENERGIA INFINITA",
+        "reserve": "{{percent}}% DE RESERVA DE BATERIA",
+        "charging": "🔌 CARREGANDO",
+        "discharging": "🔋 DESCARREGANDO",
+        "drain_rate": "TAXA DE CONSUMO:",
+        "illum_factor": "FATOR DE ILUMINAÇÃO:",
+        "anim_multip": "MULTIPL. DE ANIMAÇÃO:"
+      },
+      "config": {
+        "title": "⚙ CONFIGURAÇÃO DO SISTEMA",
+        "subtitle": "Gerencie preferências globais do aplicativo e bancos de dados locais.",
+        "sfx": "EFEITOS MECÂNICOS (SFX)",
+        "sfx_desc": "Ativa sons mecânicos físicos, como cliques e travas de botões, durante as interações com o hardware.",
+        "haptics": "FEEDBACK TÁTIL",
+        "haptics_desc": "Ativa vibrações físicas no celular que simulam a sensação tátil de pressionar botões mecânicos reais.",
+        "mechanical_sfx": "SONS MECÂNICOS",
+        "mechanical_sfx_desc": "Ativa áudio mecânico simulado para cliques de botões, travas de fita e giros de disco.",
+        "privacy": "DADOS E PRIVACIDADE",
+        "about": "SOBRE O KASSET",
+        "manual": "MANUAL E FAQ",
+        "rate_ios": "AVALIE-NOS NA APP STORE",
+        "rate_android": "AVALIE-NOS NO GOOGLE PLAY",
+        "donate": "APOIE O KASSET",
+        "donate_sub": "Pague um café para nós no Ko-fi ☕️",
+        "donate_btn": "DOAR ›",
+        "wipe": "LIMPAR BANCO DE DADOS LOCAL",
+        "last_wipe": "ÚLTIMA LIMPEZA: {{date}}",
+        "danger_btn": "PERIGO ›",
+        "wipe_success": "BANCO DE DADOS LOCAL LIMPO COM SUCESSO",
+        "kas_companion": "Companheiro KAS",
+        "kas_companion_desc": "Ativa um controlador lógico inteligente que dá feedback dinâmico sobre seus hábitos de escuta, oferece dicas de hardware ao manter pressionado e otimiza a acessibilidade.",
+        "kas_high_contrast": "Interface de alto contraste",
+        "kas_high_contrast_desc": "Aumenta a espessura das bordas de hardware, substitui cores sutis por contornos marcantes e otimiza notificações para máxima visibilidade.",
+        "startup_chime": "SOM DE INICIALIZAÇÃO",
+        "startup_chime_desc": "Toca o som de inicialização quando o aplicativo é aberto.",
+        "manual_sublabel": "Livreto de instruções e guia de solução de problemas",
+        "manual_right_label": "LER ›",
+        "language": "IDIOMA DO FIRMWARE",
+        "language_sublabel": "Atualize a ROM do sistema para um pacote de idioma localizado.",
+        "language_right_label": "MUDAR ›",
+        "privacy_right_label": "LER ›",
+        "ad_privacy": "OPÇÕES DE PRIVACIDADE DE ANÚNCIOS",
+        "ad_privacy_desc": "Gerencie suas preferências europeias de consentimento para anúncios.",
+        "ad_privacy_right_label": "GERENCIAR ›",
+        "ad_privacy_error": "Não foi possível abrir as opções de privacidade. Verifique sua conexão e tente novamente.",
+        "terms": "TERMOS DE SERVIÇO",
+        "terms_right_label": "LER ›"
+      },
+      "wipe_modal": {
+        "title": "LIMPAR BANCO DE DADOS",
+        "message": "Isso vai apagar completamente sua biblioteca de áudio escaneada, redefinir a fila de reprodução ativa e excluir seu histórico de Smart Mix. Isso NÃO vai afetar suas mixtapes personalizadas, Zona de Quarentena (faixas censuradas), emblemas desbloqueados, status Pro, configurações de hardware ou os arquivos de áudio reais no seu dispositivo.",
+        "confirm": "LIMPAR",
+        "cancel": "CANCELAR"
+      },
+      "restore_overwrite_modal": {
+        "title": "SOBRESCREVER DADOS LOCAIS",
+        "message": "Tem certeza de que deseja carregar um arquivo remoto? Isso vai sobrescrever completamente seus mixes locais atuais, a zona de quarentena e as configurações de hardware com os dados da nuvem.",
+        "confirm": "SOBRESCREVER",
+        "cancel": "CANCELAR"
+      },
+      "empty_archive_modal": {
+        "title": "ARQUIVO VAZIO DETECTADO",
+        "message": "Seu núcleo de memória local não contém dados de áudio, mixes ou arquivos em quarentena. Salvar isso vai sobrescrever e apagar completamente qualquer backup existente na nuvem. Tem certeza absoluta de que deseja enviar um estado vazio?",
+        "confirm": "SOBRESCREVER NUVEM"
+      },
+      "loader": {
+        "title": "RECONFIGURAÇÃO DE HARDWARE",
+        "target": "CHASSI ALVO:",
+        "discman": "D-50 CD PLAYER",
+        "minidisc": "MD-92 PLAYER",
+        "cassette": "TAPE DECK ANOS 80",
+        "dsp": "ALOCAÇÃO DSP:",
+        "rerouting": "REDIRECIONANDO"
+      },
+      "commercial_band": {
+        "title": "FAIXA COMERCIAL",
+        "subtitle": "Frequência de transmissão patrocinada"
+      },
+      "badges_card": {
+        "title": "MEUS EMBLEMAS",
+        "subtitle": "Veja suas conquistas e marcos de escuta",
+        "view": "VER"
+      }
+    },
+    "deck": {
+      "system_manual": {
+        "title": "MANUAL DO SISTEMA DETECTADO",
+        "message": "Quer aproveitar ao máximo seu deck? Dê uma olhada rápida no MANUAL DO USUÁRIO.\n\nEle explica os modos de reprodução (SHUF e Q), Smart Mixes, mixtapes personalizadas, a Zona de Quarentena e muito mais.\n\nLeva menos de 2 minutos — e você sempre pode acessá-lo novamente nas Configurações.",
+        "open_manual": "ABRIR MANUAL",
+        "skip": "PULAR"
+      },
+      "eject": "EJETAR",
+      "dashboard_keep_awake_toast": "MANTER TELA ACESA ATIVO. Você pode alterar isso na aba Configurações."
+    },
+    "force_update": {
+      "title": "Atualização necessária",
+      "message": "Uma nova versão do aplicativo está disponível. Atualize para continuar usando o Kasset.",
+      "button": "Atualizar agora"
+    },
+    "library": {
+      "title": "BIBLIOTECA",
+      "play_all": {
+        "play_from_top": "TOCAR TUDO",
+        "pause_playback": "PAUSAR REPRODUÇÃO",
+        "groups": "GRUPOS",
+        "album": "ÁLBUM",
+        "albums": "ÁLBUNS",
+        "artist": "ARTISTA",
+        "artists": "ARTISTAS",
+        "mix": "MIX",
+        "mixes": "MIXES",
+        "smart_mix": "SMART MIX",
+        "smart_mixes": "SMART MIXES"
+      },
+      "scanner": {
+        "title": "Scanner de armazenamento da partição",
+        "step1": "1. LOCAL DE HARDWARE ALVO:",
+        "internal": "💾 MEMÓRIA INTERNA",
+        "external": "🎴 CARTÃO EXTERNO",
+        "step2": "2. TÉCNICA DE ORGANIZAÇÃO DE DIRETÓRIOS:",
+        "folder_wise": "📁 POR PASTAS",
+        "universal": "🌐 VARREDURA UNIVERSAL",
+        "scan_hidden": "ESCANEAR ARQUIVOS OCULTOS",
+        "supported": "CODECS SUPORTADOS: {{codecs}}",
+        "rules_folder_title": "REGRAS DO ANALISADOR POR PASTAS:",
+        "rules_folder_1": "• Organizado como ",
+        "rules_folder_1a": " -> Extrai Álbum e Artista",
+        "rules_folder_2": "• Organizado como ",
+        "rules_folder_2a": " -> Extrai Álbum",
+        "rules_univ_title": "REGRAS DO ANALISADOR UNIVERSAL:",
+        "rules_univ_1": "• A estrutura de pastas é completamente ignorada.",
+        "rules_univ_2": "• Extrai Álbum e Artista exclusivamente dos metadados incorporados no próprio arquivo de áudio.",
+        "btn_scanning": "ESCANEANDO SETOR DE MÍDIA...",
+        "btn_scan": "EXECUTAR VARREDURA DE HARDWARE",
+        "wake_lock_title": "[SERVIÇO EM SEGUNDO PLANO ATIVO]",
+        "wake_lock_desc": "Você pode minimizar o aplicativo ou desligar a tela, mas observe que a varredura será bem mais lenta em segundo plano devido à otimização de bateria do sistema. Para resultados mais rápidos, deixe o aplicativo aberto. Não force o encerramento do KASSET.",
+        "last_sync_mode_folder": "VARREDURA POR PASTAS",
+        "last_sync_mode_universal": "VARREDURA UNIVERSAL",
+        "last_sync": "ÚLTIMA SINCRONIZAÇÃO CONCLUÍDA: {{date}}",
+        "loader_title": "ESCANEANDO MÓDULO DE HARDWARE",
+        "notif_traversing": "Percorrendo diretórios: {{dirs}} [{{time}}]",
+        "notif_extracting": "Extraídas {{tracks}} / {{total}} faixas [{{time}}]",
+        "notif_extracting_artwork": "Pronto para tocar! Extraindo capas... [{{resolved}} / {{total}}]",
+        "notif_cleaning": "Limpando banco de dados... [{{time}}]",
+        "notif_complete_title": "DIAGNÓSTICO: VARREDURA CONCLUÍDA",
+        "notif_complete_body": "FAIXAS: {{tracks}} | PASTAS: {{dirs}} | FAIXAS CENSURADAS: {{censoredTracks}} | PASTAS CENSURADAS: {{censoredDirs}} | TEMPO: {{time}}"
+      },
+      "dsp": {
+        "title": "Smart Mix no dispositivo",
+        "secure": "OFFLINE SEGURO",
+        "desc": "Compila playlists retrô personalizadas com base em registros diretos de telemetria de reprodução (pulos, durações e repetições) salvos no seu banco de dados isolado.",
+        "top_analytics": "PRINCIPAIS ESTATÍSTICAS LOCAIS:",
+        "view_history": "VER HISTÓRICO COMPLETO ›",
+        "sessions": "SESSÕES NO DECK",
+        "skips": "PULOS",
+        "rewinds": "RETROC.",
+        "surges": "VOL+",
+        "empty_title": "AGUARDANDO TELEMETRIA",
+        "empty_desc": "Toque algumas faixas para começar a criar seu perfil de escuta.",
+        "init": "INICIANDO COPROCESSADOR DSP...",
+        "step1": "LENDO TELEMETRIA DE REPRODUÇÃO...",
+        "step2": "ISOLANDO PADRÕES DE ALTA FREQUÊNCIA...",
+        "step3": "APLICANDO PREFERÊNCIAS PONDERADAS...",
+        "step4": "GERANDO SETORES DE FITA...",
+        "step5": "FINALIZANDO BOOTLOADER DO SMART MIX...",
+        "ready": "SMART MIX PRONTO. EJETANDO MÓDULO...",
+        "compile_btn": "COMPILAR SMART MIX",
+        "overclock_message": "Redirecionar a banda do patrocinador para analisar sua telemetria local e compilar o Smart Mix definitivo de 3 fitas. Continuar?",
+        "overclock_confirm": "INICIALIZAR"
+      },
+      "history": {
+        "title": "HISTÓRICO DE ESCUTA",
+        "subtitle": "REGISTROS DE TELEMETRIA"
+      },
+      "archive": {
+        "search": "BUSCAR NO ÍNDICE...",
+        "badge_cd": "ARQUIVO DE CDs",
+        "badge_md": "ARQUIVO DE MDs",
+        "badge_tape": "ARQUIVO DE FITAS"
+      },
+      "now_playing": {
+        "playing": "TOCANDO AGORA",
+        "idle": "SISTEMA EM ESPERA",
+        "empty": "[ DECK VAZIO - NENHUMA FITA INSERIDA ]",
+        "locate_1": "① LOCALIZAR ESTANTE",
+        "locate_1_done": "✓ ESTANTE ENCONTRADA",
+        "locate_2_cd": "② LOCALIZAR DISCO",
+        "locate_2_md": "② LOCALIZAR MD",
+        "locate_2_tape": "② LOCALIZAR FITA"
+      },
+      "group": {
+        "units": "UNIDADES",
+        "unit": "UNIDADE",
+        "censor": "CENSURAR",
+        "play": "TOCAR",
+        "playing": "TOCANDO",
+        "censor_confirm_title": "COLOCAR ARQUIVO EM QUARENTENA",
+        "censor_confirm_msg": "Censurar todas as faixas em \"{{group}}\" e movê-las para a Zona de Quarentena?",
+        "censor_toast": "ARQUIVO EM QUARENTENA",
+        "album_art_placeholder": "Imagem genérica de capa de álbum"
+      },
+      "tabs": {
+        "artists": "ARTISTAS",
+        "albums": "ÁLBUNS",
+        "mixes": "MIXES",
+        "smart": "SMART"
+      },
+      "smart_mix_titles": {
+        "THE RABBIT HOLE": "A TOCA DO COELHO",
+        "ADRENALINE SPIKE": "PICO DE ADRENALINA",
+        "WEEKEND WIND-DOWN": "DESCANSO DE FIM DE SEMANA",
+        "HEAVY ROTATION": "ROTAÇÃO PESADA",
+        "DUSTED OFF": "TIRANDO A POEIRA",
+        "THE GOLD STANDARD": "PADRÃO OURO",
+        "MIDNIGHT CRUISING": "PASSEIO DA MEIA-NOITE",
+        "THE TAPE WEAR MIX": "FITA GASTA",
+        "VOLUME MAXERS": "VOLUME NO TALO",
+        "THE B-SIDES": "LADOS B",
+        "SHUFFLE ROULETTE": "ROLETA ALEATÓRIA"
+      },
+      "smart_mix_subtitles": {
+        "THE RABBIT HOLE": "Suas faixas de foco profundo, intocadas pelo botão de pular.",
+        "ADRENALINE SPIKE": "Sucessos cheios de energia que você toca alto e rápido.",
+        "WEEKEND WIND-DOWN": "Suas faixas tranquilas favoritas para o fim de semana.",
+        "HEAVY ROTATION": "As faixas que você simplesmente não consegue parar de ouvir.",
+        "DUSTED OFF": "Joias esquecidas esperando para serem redescobertas.",
+        "THE GOLD STANDARD": "Clássicos de todos os tempos sem nenhum pulo.",
+        "MIDNIGHT CRUISING": "A trilha sonora das suas sessões da madrugada.",
+        "THE TAPE WEAR MIX": "As faixas que você mais retrocedeu.",
+        "VOLUME MAXERS": "Músicas que pedem volume máximo.",
+        "THE B-SIDES": "Faixas ainda não tocadas dos seus álbuns favoritos.",
+        "SHUFFLE ROULETTE": "Uma seleção aleatória do seu arquivo."
+      },
+      "track_modal": {
+        "title": "OPÇÕES DA FAIXA",
+        "desc": "Gerencie opções ou adicione '{{track}}' a um mix.",
+        "new_mix_placeholder": "NOME DO NOVO MIX...",
+        "btn_create_add": "CRIAR E ADICIONAR",
+        "btn_cancel": "CANCELAR",
+        "btn_censor": "CENSURAR {{media}}",
+        "censor_confirm_title": "CENSURAR {{media}}",
+        "censor_confirm_msg": "Tem certeza de que deseja censurar '{{track}}' e movê-la para a Zona de Quarentena?",
+        "censor_toast": "{{media}} CENSURADO",
+        "added_new_mix_toast": "\"{{track}}\" ADICIONADA AO NOVO MIX",
+        "added_mix_toast": "\"{{track}}\" ADICIONADA A {{mix}}",
+        "remove_from_mix_title": "REMOVER DO MIX",
+        "remove_confirm": "REMOVER",
+        "acknowledge": "ENTENDI"
+      },
+      "low_buffer": {
+        "title": "BUFFER DE TELEMETRIA BAIXO",
+        "msg": "Comece a tocar algumas fitas para treinar seu algoritmo! (Requer 30+ minutos de escuta em 5+ faixas diferentes)."
+      },
+      "tape_snapped": {
+        "title": "FITA ARREBENTADA",
+        "msg": "Arquivo não encontrado no armazenamento."
+      },
+      "empty_states": {
+        "no_mixes": "NENHUM MIX ENCONTRADO",
+        "no_results": "NENHUM RESULTADO ENCONTRADO",
+        "no_audio": "NENHUM ÁUDIO ENCONTRADO",
+        "mix_desc_1": "Toque no ícone de ",
+        "mix_desc_badge": "3 pontos",
+        "mix_desc_2": " em qualquer faixa no seu arquivo de Álbuns ou Artistas para começar a montar sua mixtape.",
+        "search_desc": "Vasculhei os arquivos, mas não encontrei o que você está procurando.",
+        "smart_mix_empty_scan": "Aprendo ouvindo junto com você. Toque algumas faixas para eu entender seu clima e começarei a gravar mixtapes personalizadas.",
+        "general_empty_scan": "Está muito silencioso por aqui. Coloque alguns arquivos de áudio no armazenamento do seu celular e eu organizo tudo para nós.",
+        "run_scan_btn": "EXECUTAR VARREDURA DE HARDWARE",
+        "smart_mix_train": "Os Smart Mixes são gerados com base no seu histórico de escuta. Comece a tocar algumas fitas para treinar seu algoritmo!",
+        "category_empty": "Nenhum arquivo de áudio encontrado nesta categoria."
+      },
+      "hardware_labels": {
+        "search_placeholder": "BUSCAR NO DIRETÓRIO"
+      },
+      "restore_modal": {
+        "title": "ESTABELECENDO ARMAZENAMENTO LOCAL...",
+        "message": "Bem-vindo ao Kasset Audio System. Você já usava o app? Posso verificar na nuvem se você tem um núcleo de memória salvo anteriormente.\n\nCONTEÚDO QUE VOU PROCURAR:\n• Configurações de hardware e temas\n• Zona de Quarentena (faixas/pastas censuradas)\n• Definições de mixtapes personalizadas\n• Telemetria e histórico de reprodução DSP\n\n⚠️ AVISO: Os arquivos de áudio reais NÃO são salvos na nuvem. Você deve colocar seus arquivos de áudio locais de volta no armazenamento deste dispositivo para que o arquivo restaurado seja vinculado corretamente.",
+        "restore": "RESTAURAR",
+        "start_fresh": "COMEÇAR DO ZERO"
+      },
+      "post_restore_modal": {
+        "title": "ARQUIVO RESTAURADO",
+        "message": "Suas configurações do KASSET, quarentena e mixes foram restaurados com sucesso.\n\nExecute uma varredura Universal ou por Pastas na tela Biblioteca para vincular seus arquivos de áudio locais."
+      },
+      "intro_walkthrough": {
+        "step": "PASSO 1 DE 2",
+        "title": "INICIALIZE O DECK",
+        "body": "Toque no botão [ SCAN ] abaixo para indexar todos os arquivos de música do seu dispositivo.\n\nO KASSET nunca faz streaming — ele apenas lê seu armazenamento local e pronto.",
+        "hint": "▼ O SCANNER ESTÁ LOGO ABAIXO ▼",
+        "dismiss": "TOQUE EM QUALQUER LUGAR PARA FECHAR"
+      },
+      "rack_walkthrough": {
+        "step": "PASSO 2 DE 2",
+        "title": "ACESSE SEU ARQUIVO",
+        "body": "Depois de escanear seu dispositivo, todos os seus arquivos de áudio estarão indexados e prontos.\n\nDeslize para CIMA o arquivo na parte inferior para abrir seu ARQUIVO DA ESTANTE e carregar uma fita.",
+        "hint": "▲ DESLIZE PARA CIMA NO DECK ▲",
+        "dismiss": "TOQUE EM QUALQUER LUGAR PARA FECHAR"
+      }
+    },
+    "manual": {
+      "title": "MANUAL DO USUÁRIO E FAQ",
+      "close": "FECHAR E VOLTAR",
+      "prev_page": "◀ PÁGINA ANTERIOR",
+      "next_page": "PRÓXIMA PÁGINA ▶",
+      "page_indicator": "PÁGINA {{current}} DE {{total}}",
+      "pages": {
+        "welcome": {
+          "tab": "📼",
+          "title": "01: BEM-VINDO AO KASSET",
+          "body": "Obrigado por adquirir o KASSET Audio System. Este aplicativo foi projetado para emular a experiência tátil e visual dos aparelhos de mídia física vintage.\n\nO KASSET Audio System foi construído sobre uma filosofia de música local em primeiro lugar. Respeitamos sua autonomia: o KASSET nunca escaneia ou lê suas pastas de áudio locais sem sua permissão explícita. Não enviamos secretamente seus hábitos de escuta para servidores corporativos, e não usamos IA para dizer o que você deve ouvir.\n\nEste player foi feito com bom senso: você tem exatamente os recursos de que precisa e absolutamente nada desnecessário. Ele não faz streaming da internet. Ele apenas reproduz os arquivos de áudio locais salvos na memória interna do seu celular ou no cartão SD. Longe do ruído dos algoritmos, o KASSET Audio System é um lugar para se desconectar da rede e mergulhar nas vibrações que você mesmo selecionou. Escaneie. Carregue uma fita. Aperte o play."
+        },
+        "scanning": {
+          "tab": "🔍",
+          "title": "02: ESCANEANDO SEU DISPOSITIVO",
+          "body": "Antes de tocar música, o Scanner de Armazenamento da Partição (FS DECK COUPLER) precisa indexar seus arquivos. O scanner é um poderoso motor offline projetado para organizar sua mídia local exatamente como você prefere. Ele conta com um motor robusto em segundo plano, o que significa que você pode iniciar uma varredura e minimizar o aplicativo ou desligar a tela com segurança enquanto uma biblioteca grande é processada.\n\n1. Vá para a aba BIBLIOTECA.\n2. Seleção de hardware alvo: escolha onde o scanner deve procurar (ex.: Memória Interna, Cartão SD Externo ou ambos).\n3. Técnica de organização de diretórios: selecione o modo de análise preferido:\n    • VARREDURA POR PASTAS: ideal se seus arquivos não têm metadados ID3, mas estão bem organizados em pastas. Ele usa o caminho do arquivo para extrair informações.\n    ↳ Álbum/Artista/Música.mp3 extrai Álbum e Artista.\n    ↳ Álbum/Música.mp3 extrai apenas o Álbum.\n    • VARREDURA UNIVERSAL: ignora completamente a estrutura de pastas. Extrai o Álbum e o Artista exclusivamente dos metadados incorporados (tags ID3) dentro do próprio arquivo de áudio.\n    *(Nota: em qualquer modo, se o scanner não encontrar o nome de um álbum ou artista, ele categorizará automaticamente essas faixas como \"ÁLBUM DESCONHECIDO\" e \"ARTISTA DESCONHECIDO\", respectivamente).*\n4. Toque no botão SCAN em 'FS DECK COUPLER'.\n5. Conceda as permissões de armazenamento se solicitado.\n6. O KASSET encontrará todos os arquivos de áudio suportados e os organizará.\n\nNOTA: você só precisa executar o scanner quando adicionar ou remover arquivos do seu dispositivo."
+        },
+        "hardware": {
+          "tab": "🎛",
+          "title": "03: O DECK DE HARDWARE",
+          "body": "A aba principal DECK abriga seu player de hardware ativo. Dependendo da sua configuração, pode ser um tape deck, um CD player ou um MiniDisc player. Sua escolha afeta tanto a estética visual quanto as características de DSP (Processamento Digital de Sinais).\n\nCONTROLES TÁTEIS:\n• Trava / Ejetar: toque no botão Trava para abrir fisicamente o deck e remover a fita ou disco atual. Enquanto o deck estiver vazio, você pode ver suas Reproduções Recentes.\n• Controles: use os botões mecânicos abaixo do deck para Tocar, Pausar ou pular para a faixa Próxima/Anterior.\n\nMÓDULOS DE REPRODUÇÃO:\n• Modo Imersivo (IMMRSV): expande o hardware para preencher a tela, ocultando a interface ao redor para que você foque totalmente na estética mecânica.\n• Aleatório (SHUF) [Modo Jukebox]: funciona como uma jukebox infinita. Ele embaralha e reproduz continuamente faixas da sua visualização atual para sempre. Quando ativo, substitui todas as configurações de Roteamento de Fila (Q).\n• Repetir Faixa (LOOP TRK): trava o deck para repetir continuamente a faixa em reprodução.\n\nROTEAMENTO DE FILA (Q):\nNo KASSET, uma \"Fila\" refere-se ao Artista, Álbum, Mix Personalizado ou Smart Mix carregado atualmente no deck. Esses modos determinam o que o controlador lógico faz quando a fila atual chega ao fim:\n• Q-Stop: a reprodução para completamente no fim da fila.\n• Q-Repeat: repete automaticamente a fila atual desde o início.\n• Q-Next: carrega e reproduz automaticamente a próxima fila em sequência na sua biblioteca.\n• Q-Loop Next: reproduz continuamente por toda a sua biblioteca, voltando para a primeira fila ao chegar ao final."
+        },
+        "smart_mix": {
+          "tab": "🧠",
+          "title": "04: SMART MIX E MIX PERSONALIZADO",
+          "body": "SMART MIX:\nO KASSET aprende o que você ouve. Assim que houver histórico de reprodução suficiente, você pode gerar um 'Smart Mix' — uma compilação algorítmica adaptada aos seus hábitos.\n\nMIXES PERSONALIZADOS:\nToque no ícone de 3 pontos (⋮) ao lado de qualquer faixa na sua biblioteca para adicioná-la a um Mix Personalizado. Você pode criar quantos quiser e nomeá-los como mixtapes de verdade."
+        },
+        "badges": {
+          "tab": "🏅",
+          "title": "05: AMANTES DE FITAS E EMBLEMAS",
+          "body": "Conforme você passa tempo com o KASSET, o controlador lógico acompanha sua dedicação ao formato. Conquistar Emblemas de Colecionador não tem a ver com esforço forçado; são recompensas orgânicas por hábitos genuínos de escuta. As métricas exatas ficam ocultas, mas o hardware está sempre observando:\n\n• NÍVEL 1 - HI-FI STARTER: a jornada começa. Concedido por ligar o deck e iniciar sua coleção.\n• NÍVEL 2 - TAPE HEAD: concedido aos usuários que mostram dedicação constante ao tocar mídias em estilo físico.\n• NÍVEL 3 - GOLDEN EAR: uma prova de escuta profunda. O hardware reconhece um hábito refinado e prolongado.\n• NÍVEL 4 - MASTER TAPE: reservado aos arquivistas. Você construiu e explorou uma enorme biblioteca local muito reproduzida.\n• NÍVEL 5 - AUDIOPHILE: o ápice absoluto. Apenas os ouvintes offline mais dedicados verão este emblema."
+        },
+        "quarantine": {
+          "tab": "☣️",
+          "title": "06: ZONA DE QUARENTENA",
+          "body": "Nem todo arquivo de áudio no seu celular pertence à sua biblioteca de música. A Zona de Quarentena permite isolar áudios específicos, e tudo ali dentro fica protegido pelo bloqueio do seu dispositivo.\n\n• Censura de faixa individual: para censurar uma única faixa, toque no ícone de 3 pontos (⋮) ao lado dela na biblioteca e selecione 'Censurar'.\n• Censura de fila: você pode censurar uma fila inteira (como um Álbum ou Artista) diretamente na biblioteca, garantindo que essas faixas nunca apareçam.\n• Censura de pasta: para banir um diretório inteiro, use o gerenciador de arquivos na aba 'Arquivos Selados' dentro da tela da Zona de Quarentena.\n• Autocensura: o scanner detecta de forma inteligente e autocensura diretórios comuns que não contêm música.\n• Botão Resgatar: dentro da Zona de Quarentena, você pode revisar os itens isolados e tocar em 'Resgatar' para restaurá-los à sua biblioteca ativa.\n\nItens na Zona de Quarentena são completamente ignorados pelo FS DECK COUPLER e nunca serão reproduzidos."
+        },
+        "remote_archive": {
+          "tab": "☁️",
+          "title": "07: ARQUIVO REMOTO",
+          "body": "Suas estatísticas de reprodução, definições de mixtapes personalizadas e configurações de hardware são preciosas. O Arquivo Remoto salva com segurança o núcleo de memória do seu Kasset diretamente na nuvem.\n\n• SALVAR ARQUIVO: use este botão para enviar o estado atual do app — incluindo configurações, emblemas e definições de mixtapes personalizadas — com segurança para o seu próprio Google Drive, sem precisar pagar ninguém nem confiar em empresas terceiras.\n• CARREGAR ARQUIVO: use este botão para trazer de volta da nuvem o núcleo de memória salvo anteriormente.\n\nInstalações novas: ao abrir o KASSET pela primeira vez após uma instalação nova, você verá automaticamente a opção CARREGAR ARQUIVO para restaurar sua configuração anterior com facilidade.\n\nNOTA: o KASSET nunca envia seus arquivos de áudio reais. O Arquivo Remoto armazena apenas seus metadados e preferências."
+        },
+        "companion": {
+          "tab": "🤖",
+          "title": "08: COMPANHEIRO KAS E ACESSIBILIDADE",
+          "body": "O Companheiro KAS é um controlador lógico inteligente integrado que observa seus hábitos de escuta e o estado do sistema para oferecer feedback reativo.\n\nRECURSOS DO COMPANHEIRO:\n• Feedback reativo: o Companheiro ocasionalmente comenta se detectar repetições obsessivas de faixa, pulos rápidos, aumentos perigosos de volume, escuta na madrugada ou conexões de energia.\n• Dicas: mantenha pressionada a maioria dos botões de hardware no Deck para que o Companheiro explique sua função.\n\nINTEGRAÇÃO DE ACESSIBILIDADE:\n• O KASSET se integra às configurações nativas de Acessibilidade do seu dispositivo.\n• Leitores de tela: o Companheiro detecta automaticamente leitores de tela (como VoiceOver ou TalkBack) e ajusta a interface para a melhor navegação.\n• Reduzir movimento: se ativado no sistema, o KASSET desativa automaticamente as animações da interface para respeitar suas preferências."
+        },
+        "pro": {
+          "tab": "⚡",
+          "title": "09: UPGRADE LIFETIME PRO",
+          "body": "O KASSET é gratuito para usar, mas o MÓDULO PRO desbloqueia a experiência offline definitiva:\n\n• Experiência sem anúncios: remove todas as interrupções patrocinadas para uma escuta pura e desconectada.\n• Chassis de deck de hardware: desbloqueia players adicionais (CD, MiniDisc).\n• Temas premium: desbloqueia estéticas exclusivas, incluindo os temas 'Clássico' e 'Escuro'.\n\nApoie o desenvolvimento e desbloqueie todo o potencial do seu sistema."
+        },
+        "marketplace": {
+          "tab": "🛒",
+          "title": "10: LOJA DE TEMAS",
+          "body": "Embora o KASSET já venha com visuais padrão, a LOJA DE TEMAS oferece um link direto para pacotes cosméticos exclusivos e seguros.\n\n• ESTÉTICAS INDEPENDENTES: a loja oferece paletas exclusivas (como Neon Glow ou Jade Serenity) que renovam completamente a iluminação e os detalhes digitais do seu hardware.\n• SINCRONIZAÇÃO SEGURA ÚNICA: os temas são comprados individualmente e vinculados permanentemente à sua conta. Após sincronizados, ficam totalmente disponíveis offline.\n• UPGRADE PRO VS. LOJA: o UPGRADE LIFETIME PRO desbloqueia os hardwares principais (CD/MD Players) e um conjunto de temas premium incluídos. A Loja contém itens cosméticos avulsos que podem ser adquiridos separadamente.\n\nPara explorar os pacotes estéticos disponíveis, vá para a aba Configurações e acesse a LOJA DE TEMAS."
+        },
+        "hardware_catalog": {
+          "tab": "📻",
+          "title": "11: EQUIPAMENTOS E HARDWARE KASSET",
+          "body": "EQUIPAMENTOS E HARDWARE KASSET é uma seleção especial de produtos físicos e acessórios de áudio recomendados por nós.\n\n• LINKS DE AFILIADOS: os itens listados neste catálogo possuem links de programas de afiliados. Se você decidir comprar produtos físicos por esses links, estará apoiando diretamente o desenvolvimento contínuo do KASSET sem custo adicional para você.\n• EQUIPAMENTOS SELECIONADOS: listamos apenas produtos que combinam com a filosofia pura, offline e de alta fidelidade do KASSET (ex.: DACs, fones de ouvido e produtos exclusivos).\n• LOJAS EXTERNAS: observe que esses itens físicos são vendidos e enviados por varejistas terceiros, não diretamente pelo KASSET.\n\nPara explorar os produtos físicos recomendados, vá para a aba Configurações e acesse EQUIPAMENTOS E HARDWARE KASSET."
+        },
+        "faq1": {
+          "tab": "❓",
+          "title": "10: FAQ E SOLUÇÃO DE PROBLEMAS",
+          "body": "P: Por que minhas músicas não estão aparecendo?\nR: Para máxima segurança offline e desempenho, o KASSET foi projetado para ler exclusivamente arquivos de áudio salvos fisicamente no seu dispositivo. Certifique-se de que suas faixas estejam totalmente baixadas em pastas padrão, como 'Music' ou 'Downloads'.\n\nSe seus arquivos estiverem baixados mas continuarem ocultos após a varredura, o motor interno KAS pode ter intervindo proativamente. Como parte do nosso recurso de censura inteligente, pastas ou arquivos de áudio específicos podem ser interceptados automaticamente e guardados na Zona de Quarentena. Isso mantém áudios que não são música fora da sua biblioteca, e você tem controle total — pode revisar e retirar a censura desses arquivos no menu Configurações a qualquer momento.\n\n(Nota: o KASSET ignora intencionalmente arquivos protegidos por DRM de serviços de streaming modernos para manter uma reprodução pura e sem compromissos.)\n\nP: O aplicativo está gastando minha bateria.\nR: O KASSET é muito otimizado, mas reproduzir arquivos de áudio sem perdas de alta resolução (como FLAC) exige mais processamento do que MP3s padrão.\n\nP: Por que a capa do álbum está faltando?\nR: Para manter nossos sistemas estritamente offline, o KASSET extrai dados visuais diretamente dos metadados incorporados (tags ID3) dos seus arquivos de áudio. Se suas faixas estiverem sem capa, verifique se os arquivos estão com as tags corretas.\n\nNo entanto, observe que, para preservar a imersão pura e autêntica da era analógica, nosso chassi padrão Tape Deck anos 80 desativa intencionalmente a exibição de capas. Esse é um recurso proposital para manter uma estética retrô autêntica e livre de distrações.\n\nPara audiófilos que precisam de metadados visuais, é possível autorizar o Módulo KASSET LIFETIME PRO UPGRADE para ativar hardwares ópticos avançados. O upgrade desbloqueia o CD Player anos 90, que exibe capas completas tanto no player quanto no arquivo, além do MiniDisc Player 92, que oferece indexação de capas em alta resolução dentro do arquivo."
+        },
+        "faq2": {
+          "tab": "🔧",
+          "title": "11: MAIS PERGUNTAS FREQUENTES",
+          "body": "P: Como mudo o tema e o chassi do aplicativo?\nR: No KASSET, seu tema visual e seu chassi de hardware são dois componentes totalmente separados. Um 'Tema' recalibra as cores e a estética visual da interface, enquanto um 'Chassi' troca fisicamente o player de áudio principal (ex.: de um Tape Deck anos 80 para um CD Player anos 90 ou um MD Player 92).\n\nPara recalibrar suas cores, vá até a aba Configurações e acesse TEMAS VISUAIS.\nPara ativar uma nova unidade de hardware, vá até a aba Configurações e acesse CHASSI DO DECK DE HARDWARE.\n\nP: Posso fazer backup das minhas playlists?\nR: Sim, mas com limites rigorosos de privacidade. O Arquivo Remoto faz backup seguro do núcleo de memória do seu KASSET — incluindo configurações, estatísticas de escuta, versão do sistema KASSET e definições de playlists personalizadas — diretamente no seu próprio Google Drive.\n\nPara sua privacidade, o KASSET NUNCA fará backup nem enviará os arquivos de áudio físicos do seu dispositivo.\n\nPara gerenciar seu núcleo de memória, vá até a aba Configurações e localize a seção ARQUIVO REMOTO. Toque em SALVAR ARQUIVO para enviar seu estado atual ou em CARREGAR ARQUIVO para recuperar uma configuração salva anteriormente.\n\nP: Quais formatos são suportados?\nR: Nosso FS Deck Coupler é altamente compatível com a maioria dos padrões de áudio offline. Atualmente, o scanner indexa e reproduz os seguintes tipos de arquivo: MP3, M4A, WAV, FLAC, AAC, MP4, ALAC, OGG e OPUS.\n\nP: Comprei o Módulo PRO / Temas, mas eles estão bloqueados novamente. Como restauro minhas compras?\nR: Se você reinstalou o aplicativo ou trocou de dispositivo, suas compras estão seguras. Para desbloquear seu conteúdo, vá até a aba Configurações, toque em 'LIFETIME PRO UPGRADE' ou 'TEMAS VISUAIS' e toque no botão 'RESTAURAR COMPRAS'.\n\n(Nota: restaurar seu Arquivo Remoto do Google Drive recupera apenas as configurações do app e as definições de playlists, não suas compras. Use sempre o botão Restaurar Compras para recuperar suas compras da App Store / Google Play.)"
+        },
+        "back_cover": {
+          "tab": "🏁",
+          "tag": "EDIÇÃO DO PROPRIETÁRIO",
+          "title": "12: SELO DA EDIÇÃO DO PROPRIETÁRIO",
+          "seal_ribbon": "EDIÇÃO DE ARQUIVO KASSET",
+          "seal_title": "KASSET AUDIO SYSTEM",
+          "seal_model": "MODELO: KAS-92 • ESPEC. REV 1.0",
+          "seal_sections": "SEÇÕES COBERTAS: 11 DE 11",
+          "seal_edition": "EDIÇÃO: KAS-92 • OFFLINE",
+          "body": "Obrigado por consultar a documentação do KASSET Audio System.\n\nTodas as 11 seções do manual, decodificadores de áudio e hardwares de reprodução estão calibrados e prontos para a sua biblioteca. Desconecte-se dos algoritmos, carregue seu álbum favorito e aproveite uma escuta offline pura e sem interrupções."
+        }
+      },
+      "subtitle": "KASSET · DOCUMENTAÇÃO DO SISTEMA"
+    },
+    "diagnostic": {
+      "title": "DIAGNÓSTICO",
+      "boot_seq": {
+        "init": "> ACORDANDO...",
+        "calibrating": "> VERIFICANDO MEUS BANCOS DE MEMÓRIA...",
+        "handshake": "> ESTABELECENDO CONEXÃO SEGURA...",
+        "done": "> ESTOU PRONTO.",
+        "waking": "> ACORDANDO...",
+        "checking_banks": "> VERIFICANDO MEUS BANCOS DE MEMÓRIA...",
+        "ready": "> ESTOU PRONTO."
+      },
+      "ghost": {
+        "service_title": "REGISTRO DE SERVIÇO (ININTERRUPTO)",
+        "sectors": "ARQUIVOS DE ÁUDIO ÚNICOS OUVIDOS: {{count}}",
+        "total_plays": "TOTAL DE REPRODUÇÕES REGISTRADAS: {{count}}",
+        "theme_found": "PACOTE DE TEMA OCULTO ENCONTRADO",
+        "encrypted": "CRIPTOGRAFADO",
+        "delivered": "ENTREGUE",
+        "all_packages": "TODOS_OS_PACOTES",
+        "decrypting": "> DESCRIPTOGRAFANDO FLUXO BRUTO PARA GUI_RENDER...",
+        "runtime": "TEMPO TOTAL REGISTRADO: {{hours}}h {{minutes}}m"
+      },
+      "unlock_seq": {
+        "admin": "> SUBSTITUIÇÃO DE ADMIN ACEITA.",
+        "unlocked": "> MODO DE DIAGNÓSTICO DESBLOQUEADO.",
+        "detected": "> PACOTE DE TEMA OCULTO DETECTADO: {{label}}"
+      },
+      "shutdown_seq": {
+        "terminating": "> ENCERRANDO MINHA SESSÃO DE DIAGNÓSTICO...",
+        "clearing": "> COLOCANDO MEUS REGISTRADORES DE MEMÓRIA PARA DORMIR...",
+        "unmounting": "> DESMONTANDO HARDWARE...",
+        "powering_down": "> DESCONECTANDO. ADEUS."
+      },
+      "badges": {
+        "tier1": "HI-FI STARTER",
+        "tier2": "TAPE HEAD",
+        "tier3": "GOLDEN EAR",
+        "tier4": "MASTER TAPE",
+        "tier5": "AUDIOPHILE"
+      },
+      "ui": {
+        "claimed_themes": "[✓] já resgatou {{count}} pacote(s) de tema oculto",
+        "claim_btn": "[ RESGATAR PACOTE ]",
+        "downloading": "> BAIXANDO {{label}}_SKIN.pkg...",
+        "installed": "> INSTALADO.",
+        "new_theme_avail": "NOVO TEMA DISPONÍVEL NAS CONFIGURAÇÕES",
+        "shutdown_btn": "[ ENCERRAR DIAGNÓSTICO ]"
+      }
+    },
+    "about": {
+      "title": "SOBRE O KASSET",
+      "subtitle": "INFORMAÇÕES E SUPORTE",
+      "manifesto": "Kasset Audio System. Projetado para feedback tátil e precisão acústica. Unindo a era de ouro dos mecanismos analógicos à fidelidade digital moderna.",
+      "system_build": {
+        "title": "COMPILAÇÃO DO SISTEMA",
+        "version": "KASSET AUDIO SYSTEM v{{version}}",
+        "build": "Revisão de build {{build}}",
+        "developer": "Desenvolvido por Kasset Digital"
+      },
+      "support": {
+        "title": "COMUNIDADE E SUPORTE",
+        "youtube_title": "Kasset Digital no YouTube",
+        "youtube_sub": "Histórias em vídeo e séries imersivas",
+        "ig_title": "Kasset Digital no Instagram",
+        "ig_sub": "Siga @kassetdigital",
+        "fb_title": "Kasset Digital no Facebook",
+        "fb_sub": "Siga-nos no Facebook",
+        "reddit_title": "Subreddit da Kasset Digital",
+        "reddit_sub": "r/KassetDigital Participe da comunidade!",
+        "kofi_title": "Apoie o desenvolvedor",
+        "kofi_sub": "Me pague um café no Ko-fi",
+        "warranty_title": "Fale com o suporte",
+        "warranty_sub": "{{supportEmail}}",
+        "privacy_title": "Política de Privacidade",
+        "privacy_sub": "Leia nossas políticas de dados",
+        "terms_title": "Termos de Serviço",
+        "terms_sub": "Leia nossos termos e política de reembolso"
+      },
+      "legal": {
+        "copyright": "© {{year}} Kasset Digital.",
+        "simulated": "Todas as peças mecânicas são simuladas."
+      },
+      "easter_egg": {
+        "title": "MODO DE DIAGNÓSTICO",
+        "message": "Restrições mecânicas desativadas. (Easter Egg desbloqueado!)",
+        "btn_ack": "ENTENDI",
+        "btn_close": "FECHAR"
+      }
+    },
+    "privacy": {
+      "title": "DADOS E PRIVACIDADE",
+      "subtitle": "PRIVACIDADE LOCAL PRIMEIRO",
+      "error_title": "NÃO FOI POSSÍVEL LOCALIZAR A POLÍTICA SEGURA.",
+      "error_sub": "VERIFIQUE SUA CONEXÃO OU TENTE NOVAMENTE MAIS TARDE."
+    },
+    "badges": {
+      "title": "MEUS EMBLEMAS",
+      "subtitle": "CONQUISTAS E MARCOS",
+      "empty_state": "Ouça mais músicas para conquistar seu primeiro emblema!",
+      "detail_modal": {
+        "share": "COMPARTILHAR",
+        "close": "FECHAR",
+        "milestone_stats": "ESTATÍSTICAS DO MARCO",
+        "delta_tracks": "Faixas para conquistar",
+        "delta_albums": "Álbuns para conquistar",
+        "delta_artists": "Artistas para conquistar",
+        "delta_time": "Tempo de escuta para conquistar",
+        "total_stats": "PROGRESSO TOTAL",
+        "total_tracks": "Total de faixas",
+        "total_albums": "Total de álbuns",
+        "total_artists": "Total de artistas",
+        "total_time": "Tempo total",
+        "favorites": "MAIS OUVIDOS",
+        "top_track": "Faixa principal",
+        "top_album": "Álbum principal",
+        "top_artist": "Artista principal",
+        "unknown": "Desconhecido",
+        "till_date": "Até hoje"
+      }
+    },
+    "quarantine_screen": {
+      "title": "ZONA DE QUARENTENA",
+      "subtitle": "ACESSO RESTRITO",
+      "tape_names": {
+        "md": "MDs CENSURADOS",
+        "cd": "CDs CENSURADOS",
+        "tape": "FITAS CENSURADAS"
+      },
+      "rescue_track": {
+        "title": "RESGATAR FAIXA",
+        "message": "Vai trazer esta de volta? Vou restaurá-la na minha biblioteca ativa imediatamente.",
+        "confirm": "RESGATAR"
+      },
+      "break_seal": {
+        "title": "ROMPER SELO",
+        "message": "Tem certeza de que deseja desbloquear esta pasta e escanear seu conteúdo?",
+        "confirm": "ROMPER SELO"
+      },
+      "rescue_group": {
+        "title_artist": "RESGATAR ARTISTA",
+        "title_album": "RESGATAR ÁLBUM",
+        "msg_artist": "Vai trazer estas de volta? Vou restaurar todas as {{count}} faixas de \"{{group}}\" na minha biblioteca ativa.",
+        "msg_album": "Vai trazer estas de volta? Vou restaurar todas as {{count}} faixas de \"{{group}}\" na minha biblioteca ativa.",
+        "confirm": "RESGATAR TUDO"
+      },
+      "tabs": {
+        "sealed_archives": "ARQUIVOS SELADOS ({{count}})"
+      },
+      "filters": {
+        "group_artist": "AGRUPAR POR ARTISTA",
+        "group_album": "AGRUPAR POR ÁLBUM"
+      },
+      "empty_states": {
+        "no_tracks": "NENHUMA FAIXA CENSURADA",
+        "no_archives": "NENHUM ARQUIVO SELADO"
+      },
+      "track_item": {
+        "track": "Faixa",
+        "tracks": "Faixas",
+        "unknown_album": "Álbum desconhecido",
+        "unknown_artist": "Artista desconhecido",
+        "auto_intercept": "AUTOINTERCEPTAÇÃO: {{reason}}",
+        "user_censored": "CENSURADO PELO USUÁRIO",
+        "btn_rescue": "RESGATAR"
+      },
+      "folder_item": {
+        "btn_seal_new": "SELAR NOVO DIRETÓRIO",
+        "btn_break_seal": "ROMPER SELO",
+        "manual_reason": "Selado manualmente pelo usuário"
+      }
+    },
+    "hardware_catalog": {
+      "title": "EQUIPAMENTOS E HARDWARE",
+      "subtitle": "ELETRÔNICOS E PRODUTOS POR ENCOMENDA",
+      "intro": "Eleve sua experiência física de escuta com equipamentos retrô selecionados, DACs de alta fidelidade, acessórios analógicos e produtos exclusivos.",
+      "loading": "CONECTANDO AO SERVIDOR...",
+      "btn_order": "VER PREÇO ATUAL ↗",
+      "disclaimer": "AVISO: O Kasset participa de programas externos de afiliados. Podemos receber uma comissão por compras qualificadas feitas através destes links, sem custo extra para você.",
+      "empty_title": "CATÁLOGO OFFLINE",
+      "empty_sub": "Estamos buscando novos produtos físicos no momento. Volte mais tarde."
+    },
+    "terms": {
+      "title": "TERMOS DE SERVIÇO E POLÍTICA DE REEMBOLSO",
+      "subtitle": "ACORDOS LEGAIS",
+      "error_title": "PÁGINA_NÃO_ENCONTRADA",
+      "error_sub": "Verifique sua conexão e tente novamente."
+    }
+  },
+  "common": {
+    "ok": "OK",
+    "cancel": "CANCELAR",
+    "confirm": "CONFIRMAR",
+    "sponsored": "Patrocinado",
+    "unlock_ad_free_dsp": "Desbloquear DSP sem anúncios",
+    "back": "VOLTAR",
+    "error": "ERRO",
+    "success": "SUCESSO",
+    "media": {
+      "tape": "FITA",
+      "md": "MD",
+      "cd": "CD",
+      "dir": "PASTA"
+    },
+    "loader": {
+      "ad_uplink": "ESTABELECENDO LINK SEGURO"
+    },
+    "never": "NUNCA"
+  },
+  "components": {
+    "notification_modal": {
+      "inbox": "Caixa de entrada",
+      "clear": "Limpar",
+      "all_caught_up": "Tudo em dia!",
+      "no_new_notifications": "Você não tem novas notificações."
+    },
+    "file_browser": {
+      "title": "NAVEGADOR DE DIRETÓRIOS",
+      "select_drive": "SELECIONAR UNIDADE",
+      "internal_storage_path": "INTERNAL_STORAGE",
+      "scanning": "ESCANEANDO...",
+      "access_denied": "ACESSO NEGADO OU PASTA ILEGÍVEL",
+      "go_up": ".. (VOLTAR)",
+      "internal_storage": "MEMÓRIA INTERNA",
+      "sd_card": "CARTÃO SD ({{name}})",
+      "dir_empty": "PASTA VAZIA",
+      "btn_seal": "SELAR"
+    },
+    "sticker_unlock_modal": {
+      "title": "NOVO EMBLEMA CONQUISTADO",
+      "subtitle": "Você acumulou ótimas horas de escuta. Este novo emblema foi colado no seu deck — mostre seu respeito pelo som analógico.",
+      "showcase": "EXIBIR",
+      "sweet": "DEMAIS"
+    },
+    "tabs": {
+      "deck": "DECK",
+      "library": "BIBLIOTECA",
+      "settings": "CONFIG."
+    },
+    "pro_upsell": {
+      "offline": "Offline",
+      "no_purchases_found": "Nenhuma compra encontrada. Verifique se você está conectado à conta original do Google Play usada na compra.",
+      "purchase_failed_title": "FALHA NA COMPRA",
+      "context_promo_tape": "Cansado de mídias promocionais ocupando seu arquivo? Faça upgrade para banir permanentemente fitas promocionais das suas estantes.",
+      "context_sticker": "Não deixe adesivos corporativos estragarem seu lindo equipamento vintage. Faça upgrade para removê-los para sempre.",
+      "context_dsp": "Desbloqueie coprocessamento DSP no dispositivo ilimitado e sem anúncios para seus Smart Mixes.",
+      "context_settings_expansion": "Instale o Módulo de Expansão de Hardware Pro para desbloquear todos os recursos premium, escuta sem anúncios e temas exclusivos de hardware.",
+      "context_default": "Escolha o Kasset LIFETIME PRO UPGRADE para a experiência retrô definitiva sem anúncios.",
+      "feature1": "• Experiência sem anúncios",
+      "feature2": "• Desbloqueie chassis de deck de hardware (CD, MiniDisc)",
+      "feature3": "• Desbloqueie temas premium ('Clássico' e 'Escuro')",
+      "feature4": "• Apoie desenvolvedores independentes",
+      "cta_button": "DESBLOQUEAR AGORA - {{price}}",
+      "restore_btn": "RESTAURAR COMPRAS",
+      "billing_error": "Link de cobrança indisponível. Conecte-se à rede para desbloquear os recursos Pro.",
+      "store_unavailable": "Loja indisponível. Tente novamente mais tarde.",
+      "success_title": "LIFETIME PRO ATIVADO",
+      "success_message": "Bem-vindo ao nível Pro. Todos os módulos de hardware, temas e reprodução sem anúncios estão desbloqueados.",
+      "lets_go": "VAMOS LÁ  →",
+      "purchase_pending": "Seu pagamento está pendente. Ativaremos sua compra assim que for confirmado."
+    },
+    "badge_share_card": {
+      "title": "Top ouvinte de {{topArtist}}",
+      "subtitle": "Desbloqueei o marco {{badgeTitle}} com {{totalTracks}} faixas e {{totalHours}} horas de escuta total no KASSET.",
+      "unknown_artist": "Artista desconhecido"
+    },
+    "language_selector": {
+      "fetching": "BUSCANDO IDIOMAS...",
+      "retry": "TENTAR NOVAMENTE",
+      "cloud": "NUVEM",
+      "downloaded": " (Baixado)",
+      "close": "FECHAR",
+      "offline_error": "Link indisponível. Não foi possível conectar ao servidor de idiomas.",
+      "uplink_failed": "FALHA NO LINK",
+      "download_failed": "FALHA NO DOWNLOAD",
+      "refresh_success": "Idioma atualizado com sucesso"
+    },
+    "force_update": {
+      "title": "ATUALIZAÇÃO NECESSÁRIA",
+      "message": "ATUALIZAÇÃO NECESSÁRIA — NOVA VERSÃO DO APP DISPONÍVEL",
+      "subtext": "Uma atualização de software é necessária para continuar usando o KASSET. Atualize pela loja de aplicativos.",
+      "button": "ATUALIZAR AGORA"
+    },
+    "error_boundary": {
+      "title": "Falha no sistema",
+      "message": "A interface encontrou um erro inesperado. A reprodução da fita deve continuar sem interrupções.",
+      "restart": "Reiniciar interface"
+    },
+    "system": {
+      "uplink_unavailable": "Link indisponível. Não foi possível estabelecer conexão."
+    },
+    "monetization": {
+      "disclaimer_prefix": "Ao comprar, você concorda com nossos ",
+      "disclaimer_terms": "Termos de Serviço (incluindo Política de Reembolso)",
+      "disclaimer_and": " e nossa ",
+      "disclaimer_privacy": "Política de Privacidade"
+    }
+  },
+  "a11y": {
+    "play_pause": "Reproduzir ou pausar a faixa atual",
+    "next_track": "Avançar para a próxima faixa",
+    "prev_track": "Voltar para a faixa anterior",
+    "open_menu": "Abrir o menu de opções da faixa",
+    "censor_track": "Censurar esta faixa e mover para a quarentena",
+    "add_to_mix": "Adicionar esta faixa ao mix atual",
+    "toggle_setting": "Alternar configuração",
+    "hardware_deck": "Visualizador do deck de fita cassete",
+    "playback_context": "Tocando agora de {{mode}} {{query}}, faixa {{current}} de {{total}}."
+  },
+  "kas": {
+    "last_track": "ESTA É A ÚLTIMA FAIXA DA PLAYLIST.",
+    "dislike_reaction": "Não curtiu a vibe? Você pode tentar tocar uma mixtape diferente.",
+    "obsession_reaction": "Você gosta mesmo dessa. Anotei para os seus Smart Mixes.",
+    "power_mode_reaction": "Detectei energia da tomada. Vou desativar todas as restrições de hardware.",
+    "volume_surge_reaction": "Vi que você está levando o volume ao máximo. Cuidado com os ouvidos.",
+    "late_night_reaction": "Notei que já está tarde. Vou ajustar meus parâmetros de reprodução para seu foco ideal.",
+    "censor_regret_reaction": "Mudou de ideia? Estou restaurando esta faixa na minha memória ativa.",
+    "companion_enabled_reaction": "Estou online e observando. Aviso se detectar algo incomum.",
+    "uploading_core": "> ENVIANDO MINHAS CONFIGURAÇÕES, ARQUIVO DE QUARENTENA E MIXTAPES PARA A NUVEM...",
+    "downloading_core": "> ASSIMILANDO SUAS CONFIGURAÇÕES, ARQUIVO DE QUARENTENA E MIXTAPES ANTERIORES...",
+    "screen_reader_reaction": "Detectei um leitor de tela. Vou otimizar minha interface para feedback por voz.",
+    "reduce_motion_reaction": "Vou minimizar as transições visuais para atender às suas preferências de movimento.",
+    "explain_play_pause": "Este botão alterna a reprodução de áudio no meu tape deck.",
+    "explain_next_track": "Isto avança o mecanismo da fita para a próxima faixa de áudio.",
+    "explain_prev_track": "Isto retrocede o mecanismo da fita para o início da faixa.",
+    "explain_hardware_deck": "Esta é a carcaça física do meu deck. Não serve para nada além de ficar estilosa.",
+    "explain_menu": "Abre meu menu contextual para esta faixa, para você colocá-la em um mix ou censurá-la.",
+    "tooltip_latch": "Toque para ejetar fisicamente a fila atual e ver suas reproduções recentes.",
+    "tooltip_immrsv": "Toque para expandir a interface de hardware e preencher toda a tela.",
+    "tooltip_eject": "Toque para ejetar o disco ou fita atual.",
+    "tooltip_shuf": "Alterna o modo aleatório. Quando ativo, vou embaralhar a ordem de reprodução.",
+    "tooltip_loop": "Alterna a repetição de faixa. Quando ativo, vou repetir esta faixa para sempre.",
+    "tooltip_queue_routing": "Roteamento de Fila: controla o que faço quando a fita ou mix atual termina.",
+    "tooltip_play": "Toque para ligar o motor e iniciar a reprodução.",
+    "tooltip_pause": "Toque para pausar o motor.",
+    "tooltip_stop": "Toque para interromper completamente a reprodução.",
+    "tooltip_prev": "Toque para voltar para a faixa anterior.",
+    "tooltip_rew": "Mantenha pressionado para retroceder a faixa atual.",
+    "tooltip_fwd": "Mantenha pressionado para avançar rapidamente a faixa atual.",
+    "tooltip_next": "Toque para pular para a próxima faixa.",
+    "shuffle_search_reaction": "Embaralhando as {{count}} faixas da sua busca recente.",
+    "shuffle_single_track": "Embaralhar uma única faixa não muda muita coisa. Você ainda está preso à sua busca recente.",
+    "repeat_search_reaction": "Repetindo as {{count}} faixas da sua busca recente.",
+    "qnext_search_reaction": "O roteamento de fila vai avançar pelos resultados da sua busca recente.",
+    "qnext_loop_search_reaction": "O roteamento de fila vai repetir continuamente os resultados da sua busca recente.",
+    "qstop_search_reaction": "A reprodução vai parar completamente ao final dos resultados da sua busca recente.",
+    "loop_search_reaction": "Repetindo esta faixa específica da sua busca recente."
+  },
+  "playback_errors": {
+    "too_many_corrupt": "ARQUIVOS CORROMPIDOS DEMAIS. PARANDO A REPRODUÇÃO.",
+    "drive_disconnected": "Unidade de armazenamento desconectada ou arquivos movidos.",
+    "drive_disconnected_toast": "{{count}} FAIXAS PULADAS: UNIDADE DESCONECTADA",
+    "drive_disconnected_toast_single": "UNIDADE DESCONECTADA OU ARQUIVO MOVIDO.",
+    "files_corrupted": "Vários arquivos de áudio estão corrompidos.",
+    "files_corrupted_toast": "{{count}} FAIXAS PULADAS: ARQUIVOS CORROMPIDOS",
+    "files_corrupted_toast_single": "ARQUIVO DE ÁUDIO CORROMPIDO. PULANDO...",
+    "files_unavailable": "Várias faixas estão indisponíveis ou corrompidas.",
+    "files_unavailable_toast": "{{count}} FAIXAS PULADAS: FAIXAS INDISPONÍVEIS",
+    "file_not_found": "O arquivo de \"{{title}}\" não foi encontrado.",
+    "file_appears_corrupt": "O arquivo de \"{{title}}\" parece estar corrompido.",
+    "track_skipped": "Faixa pulada",
+    "tracks_skipped_plural": "{{count}} faixas puladas",
+    "track_quarantined": "Faixa em quarentena",
+    "tracks_quarantined_plural": "{{count}} faixas em quarentena",
+    "track_unavailable": "Faixa indisponível",
+    "tracks_unavailable_plural": "{{count}} faixas indisponíveis"
+  },
+  "errors": {
+    "err_missing_data": "Dados da compra ausentes.",
+    "err_ios_unimplemented": "As compras no iOS ainda não estão configuradas no servidor.",
+    "err_invalid_receipt": "Recibo de compra inválido.",
+    "err_purchase_unverified": "Não foi possível verificar a compra.",
+    "err_purchase_refunded": "Esta compra foi reembolsada e removida da sua conta; tente comprar novamente em alguns minutos.",
+    "err_theme_not_found": "Dados do tema não encontrados no armazenamento seguro.",
+    "err_storage_fetch_failed": "Falha ao recuperar os dados seguros do tema.",
+    "err_already_owned": "Já comprado. Toque em Restaurar Compras para desbloquear seu conteúdo.",
+    "err_store_unavailable": "A loja está temporariamente indisponível. Tente novamente mais tarde."
+  }
+}

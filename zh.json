@@ -1,0 +1,886 @@
+{
+  "iap": {
+    "already_owned_msg": "您已购买此内容。请点击“恢复购买”以解锁。",
+    "delayed_verification_msg": "服务器验证延迟。未确认的扣款将按商店退款政策自动处理，您也可以稍后点击“恢复购买”。"
+  },
+  "screens": {
+    "marketplace": {
+      "title": "主题商店",
+      "subtitle": "信号级复古美学",
+      "offline_banner": "📡 离线 — 您已拥有的主题",
+      "connecting": "正在连接主题商店...",
+      "empty": "暂无可用主题。",
+      "owned": "已拥有",
+      "theme_unlocked_title": "主题已解锁",
+      "theme_unlocked_msg": "{{label}} 现已支持离线使用。",
+      "purchase_failed_title": "购买失败",
+      "purchase_failed_msg": "无法验证购买",
+      "feature_color_profile": "• 包含完整配色方案",
+      "feature_offline": "• 解锁后可离线使用",
+      "feature_hardware": "• 兼容所有硬件机身外观",
+      "unlock_theme_cta": "解锁此主题 · ",
+      "retry": "重试",
+      "refresh_catalog": "刷新目录",
+      "owned_badge": "✓ 已拥有",
+      "apply_theme": "应用主题",
+      "high_contrast": {
+        "title": "高对比度模式已开启",
+        "message": "当前已为无障碍显示开启高对比度界面，这将覆盖自定义主题颜色。是否关闭高对比度模式以预览此主题？",
+        "confirm": "关闭并应用"
+      },
+      "theme_applied_title": "主题已应用",
+      "theme_applied_msg": "{{label}} 现已启用。",
+      "theme_needs_restore": "需要恢复主题数据，请点击下方获取。",
+      "restore_purchase": "恢复购买",
+      "restored_title": "已恢复",
+      "restored_msg": "{{label}} 已准备就绪，可以应用。",
+      "restored_msg_plural": "您的主题已准备就绪，可以应用。",
+      "no_purchase_found": "未找到匹配的购买记录。",
+      "restore_failed": "恢复失败，请重试。",
+      "purchase_pending": "您的付款正在处理中，结算完成后将自动激活主题。"
+    },
+    "settings": {
+      "title": "系统设置与机身",
+      "subtitle": "KASSET 目录配置",
+      "pro_expansion": {
+        "title": "PRO 扩展插槽",
+        "subtitle": "安装 LIFETIME PRO 模块",
+        "badge": "LIFETIME PRO"
+      },
+      "community": {
+        "title": "📡 社区与支持",
+        "subtitle": "联系 Kasset Digital 或向我们的支持团队寻求帮助。",
+        "reddit": "REDDIT",
+        "youtube": "YOUTUBE",
+        "instagram": "INSTAGRAM",
+        "facebook": "FACEBOOK",
+        "support": "支持"
+      },
+      "chassis": {
+        "title": "📟 硬件机身",
+        "subtitle": "切换磁头与激光拾音器，还原经典历史硬件规格。"
+      },
+      "themes": {
+        "title": "🎨 视觉主题",
+        "subtitle": "自定义应用视觉风格与硬件外观。",
+        "failed_sync_pro": "无法同步 PRO 目录",
+        "tap_to_retry": "点击重试",
+        "offline": "离线",
+        "load_pro": "联网以浏览 PRO 主题",
+        "restore_pro": "联网以恢复主题",
+        "marketplace": "🛒 主题商店"
+      },
+      "dashboard": {
+        "title": "🔆 仪表盘 / 桌面模式",
+        "subtitle": "沉浸模式开启时保持屏幕常亮。"
+      },
+      "focus": {
+        "title": "🔇 专注模式（免打扰）",
+        "subtitle": "磁带转动时我将屏蔽所有外界干扰，只留你与音乐。"
+      },
+      "quarantine": {
+        "title": "☣️ 隔离区",
+        "subtitle": "管理已屏蔽曲目以及从主曲库中自动拦截的杂项文件夹。",
+        "inspect": "查看",
+        "unlock_prompt": "解锁隔离区",
+        "cancel": "取消",
+        "fallback_prompt": "使用设备密码"
+      },
+      "archive": {
+        "title": "☁️ 远程存档",
+        "subtitle": "将您的 Pro 状态、已达成徽章、已解锁外观与偏好设置安全备份至 Google Drive。",
+        "store": "保存存档",
+        "load": "读取存档",
+        "locating": "> 正在定位内存核心...",
+        "uploading": "> 正在上传核心数据...",
+        "upload_complete": "> 上传完成。",
+        "downloading": "> 正在下载核心数据...",
+        "restore_complete": "> 恢复完成。",
+        "error": "> 错误：",
+        "loader_uploading": "正在上传至云端",
+        "loader_restoring": "正在从云端恢复",
+        "loader_wiping": "正在清空数据库",
+        "uplink_error": "上行链路不可用，无法连接至云端存档。",
+        "error_generic": "> 错误：云端同步失败",
+        "error_cancelled": "> 已中止：登录已取消。",
+        "error_in_progress": "> 忙碌：登录正在进行中，请稍候。",
+        "error_no_backup": "> 未找到备份：您的云端存档尚未保存任何数据。",
+        "error_decryption": "> 解密失败：该备份可能属于其他账号。",
+        "error_no_user": "> 认证错误：无法识别当前登录用户。",
+        "midflight_error": "传输途中链路中断，操作已中止，数据未损坏。",
+        "disclaimer": "注意：Pro 与主题购买记录永久绑定于您的 Google Play 商店账号，而非备份文件。您可以安心将此备份存储于任意 Google 账号。",
+        "restore_success": "存档恢复成功。"
+      },
+      "catalog": {
+        "title": "🛍️ KASSET 装备与硬件",
+        "subtitle": "由我们精选推荐的复古音频设备、实体周边及配件。",
+        "browse": "浏览"
+      },
+      "power": {
+        "title": "🔋 电源矩阵",
+        "subtitle": "根据当前电量及不同年代机械机身的功耗，校准系统运行限制。",
+        "ac_plugged": "已接通交流电源",
+        "feedback": "电源反馈",
+        "infinite": "无限电力",
+        "reserve": "剩余电量 {{percent}}%",
+        "charging": "🔌 充电中",
+        "discharging": "🔋 放电中",
+        "drain_rate": "耗电速率：",
+        "illum_factor": "背光系数：",
+        "anim_multip": "动画倍率："
+      },
+      "config": {
+        "title": "⚙ 系统配置",
+        "subtitle": "管理全局应用偏好设置与本地数据库。",
+        "sfx": "机械音效",
+        "sfx_desc": "在操作硬件控件时启用按键卡扣与舱门开合等实体机械音效。",
+        "haptics": "触觉反馈",
+        "haptics_desc": "启用设备震动反馈，模拟按下真实机械按键的手感。",
+        "mechanical_sfx": "机械声效",
+        "mechanical_sfx_desc": "启用按键点击、磁带卡入与光盘旋转等模拟机械声效。",
+        "privacy": "数据与隐私",
+        "about": "关于 KASSET",
+        "manual": "手册与常见问题",
+        "rate_ios": "在 APP STORE 评价我们",
+        "rate_android": "在 GOOGLE PLAY 评价我们",
+        "donate": "支持 KASSET",
+        "donate_sub": "在 Ko-fi 请我们喝杯咖啡 ☕️",
+        "donate_btn": "支持 ›",
+        "wipe": "清空本地数据库",
+        "last_wipe": "上次清空：{{date}}",
+        "danger_btn": "危险 ›",
+        "wipe_success": "本地数据库已成功清空",
+        "kas_companion": "KAS 伴侣",
+        "kas_companion_desc": "启用具有感知能力的逻辑控制器，动态反馈您的听歌习惯、长按显示硬件提示，并优化无障碍体验。",
+        "kas_high_contrast": "高对比度界面",
+        "kas_high_contrast_desc": "加粗硬件边框，将柔和配色替换为鲜明轮廓，并优化通知显示以获得最佳辨识度。",
+        "startup_chime": "启动提示音",
+        "startup_chime_desc": "应用启动时播放开机提示音。",
+        "manual_sublabel": "使用说明书与故障排查指南",
+        "manual_right_label": "阅读 ›",
+        "language": "固件语言",
+        "language_sublabel": "为系统 ROM 刷入本地化语言包。",
+        "language_right_label": "更改 ›",
+        "privacy_right_label": "阅读 ›",
+        "ad_privacy": "广告隐私选项",
+        "ad_privacy_desc": "管理您的欧洲地区广告同意偏好设置。",
+        "ad_privacy_right_label": "管理 ›",
+        "ad_privacy_error": "无法打开隐私选项，请检查网络连接后重试。",
+        "terms": "服务条款",
+        "terms_right_label": "阅读 ›"
+      },
+      "wipe_modal": {
+        "title": "清空数据库",
+        "message": "这将彻底清除已扫描的音频库、重置当前播放队列并删除智能合辑历史记录。不会影响您的自定义磁带合辑、隔离区（已屏蔽曲目）、已解锁徽章、Pro 状态、硬件配置或设备上的实际音频文件。",
+        "confirm": "清空",
+        "cancel": "取消"
+      },
+      "restore_overwrite_modal": {
+        "title": "覆盖本地数据",
+        "message": "确定要读取远程存档吗？这将使用云端数据完全覆盖您当前的本地合辑、隔离区和硬件配置。",
+        "confirm": "覆盖",
+        "cancel": "取消"
+      },
+      "empty_archive_modal": {
+        "title": "检测到空存档",
+        "message": "您的本地内存核心中没有音频数据、合辑或隔离文件。保存空存档将完全覆盖并清除云端已有的备份。确定要上传空状态吗？",
+        "confirm": "覆盖云端"
+      },
+      "loader": {
+        "title": "硬件重配置",
+        "target": "目标机身：",
+        "discman": "D-50 CD 播放器",
+        "minidisc": "MD-92 播放器",
+        "cassette": "80 年代磁带机",
+        "dsp": "DSP 资源分配：",
+        "rerouting": "正在重路由"
+      },
+      "commercial_band": {
+        "title": "商业频段",
+        "subtitle": "赞助广播频率"
+      },
+      "badges_card": {
+        "title": "我的徽章",
+        "subtitle": "查看您已获得的听歌里程碑",
+        "view": "查看"
+      }
+    },
+    "deck": {
+      "system_manual": {
+        "title": "检测到系统手册",
+        "message": "想充分发挥播放机的全部潜能？快速浏览一下《用户手册》吧。\n\n内容涵盖播放模式（SHUF 与 Q）、智能合辑、自定义磁带合辑、隔离区等。\n\n阅读只需不到 2 分钟——您也可以随时在“设置”中再次查看。",
+        "open_manual": "打开手册",
+        "skip": "跳过"
+      },
+      "eject": "弹出",
+      "dashboard_keep_awake_toast": "仪表盘常亮模式已激活，您可以在“设置”标签页中更改此选项。"
+    },
+    "force_update": {
+      "title": "需要更新",
+      "message": "检测到应用新版本。请更新后继续使用 Kasset。",
+      "button": "立即更新"
+    },
+    "library": {
+      "title": "曲库",
+      "play_all": {
+        "play_from_top": "播放全部",
+        "pause_playback": "暂停播放",
+        "groups": "分组",
+        "album": "专辑",
+        "albums": "专辑",
+        "artist": "艺术家",
+        "artists": "艺术家",
+        "mix": "合辑",
+        "mixes": "合辑",
+        "smart_mix": "智能合辑",
+        "smart_mixes": "智能合辑"
+      },
+      "scanner": {
+        "title": "分区存储扫描器",
+        "step1": "1. 目标硬件位置：",
+        "internal": "💾 内置存储",
+        "external": "🎴 外置存储卡",
+        "step2": "2. 目录归类方式：",
+        "folder_wise": "📁 按文件夹",
+        "universal": "🌐 全局扫描",
+        "scan_hidden": "扫描隐藏文件",
+        "supported": "支持格式：{{codecs}}",
+        "rules_folder_title": "文件夹解析规则：",
+        "rules_folder_1": "• 路径格式为 ",
+        "rules_folder_1a": " -> 提取专辑与艺术家",
+        "rules_folder_2": "• 路径格式为 ",
+        "rules_folder_2a": " -> 仅提取专辑",
+        "rules_univ_title": "全局解析规则：",
+        "rules_univ_1": "• 完全忽略文件夹结构。",
+        "rules_univ_2": "• 仅从音频文件内嵌的元数据中提取专辑与艺术家信息。",
+        "btn_scanning": "正在扫描媒体扇区...",
+        "btn_scan": "运行硬件设备扫描",
+        "wake_lock_title": "[后台服务已启动]",
+        "wake_lock_desc": "您可以最小化应用或关闭屏幕，但请注意受系统省电优化影响，后台扫描速度会明显变慢。如需最快完成，请保持应用前台打开，切勿强行退出 KASSET。",
+        "last_sync_mode_folder": "文件夹扫描",
+        "last_sync_mode_universal": "全局扫描",
+        "last_sync": "上次完成同步：{{date}}",
+        "loader_title": "正在扫描硬件模块",
+        "notif_traversing": "正在遍历目录：{{dirs}} [{{time}}]",
+        "notif_extracting": "已提取 {{tracks}} / {{total}} 首曲目 [{{time}}]",
+        "notif_extracting_artwork": "已可播放！正在提取封面... [{{resolved}} / {{total}}]",
+        "notif_cleaning": "正在清理数据库... [{{time}}]",
+        "notif_complete_title": "诊断：扫描完成",
+        "notif_complete_body": "曲目：{{tracks}} | 目录：{{dirs}} | 已屏蔽曲目：{{censoredTracks}} | 已屏蔽目录：{{censoredDirs}} | 耗时：{{time}}"
+      },
+      "dsp": {
+        "title": "本地智能合辑",
+        "secure": "离线安全",
+        "desc": "基于保存在本地沙盒数据库中的直接播放遥测日志（切歌、时长与重复播放），生成专属复古播放列表。",
+        "top_analytics": "本地播放数据分析：",
+        "view_history": "查看完整历史 ›",
+        "sessions": "播放会话",
+        "skips": "跳过",
+        "rewinds": "倒带",
+        "surges": "音量+",
+        "empty_title": "等待遥测数据",
+        "empty_desc": "先播放几首曲目，开始建立您的听歌画像。",
+        "init": "正在启动 DSP 协处理器...",
+        "step1": "正在读取播放遥测数据...",
+        "step2": "正在隔离高频偏好模式...",
+        "step3": "正在应用权重偏好...",
+        "step4": "正在生成磁带扇区...",
+        "step5": "正在完成智能合辑引导程序...",
+        "ready": "智能合辑已就绪，正在弹出模块...",
+        "compile_btn": "生成智能合辑",
+        "overclock_message": "是否临时调用赞助带宽分析本地遥测数据，并为您生成终极 3 盘磁带智能合辑？",
+        "overclock_confirm": "开始初始化"
+      },
+      "history": {
+        "title": "收听历史",
+        "subtitle": "遥测日志"
+      },
+      "archive": {
+        "search": "检索机架索引...",
+        "badge_cd": "CD 档案",
+        "badge_md": "MD 档案",
+        "badge_tape": "磁带档案"
+      },
+      "now_playing": {
+        "playing": "正在播放",
+        "idle": "系统待机",
+        "empty": "[ 舱内为空 - 未装入磁带 ]",
+        "locate_1": "① 定位货架",
+        "locate_1_done": "✓ 已找到货架",
+        "locate_2_cd": "② 定位光盘",
+        "locate_2_md": "② 定位 MD",
+        "locate_2_tape": "② 定位磁带"
+      },
+      "group": {
+        "units": "项",
+        "unit": "项",
+        "censor": "屏蔽",
+        "play": "播放",
+        "playing": "播放中",
+        "censor_confirm_title": "隔离档案",
+        "censor_confirm_msg": "确定要屏蔽“{{group}}”中的所有曲目并将其移至隔离区吗？",
+        "censor_toast": "档案已隔离",
+        "album_art_placeholder": "默认专辑封面占位图"
+      },
+      "tabs": {
+        "artists": "艺术家",
+        "albums": "专辑",
+        "mixes": "合辑",
+        "smart": "智能"
+      },
+      "smart_mix_titles": {
+        "THE RABBIT HOLE": "沉浸深潜",
+        "ADRENALINE SPIKE": "肾上腺素飙升",
+        "WEEKEND WIND-DOWN": "周末放空",
+        "HEAVY ROTATION": "单曲高频",
+        "DUSTED OFF": "拂尘重听",
+        "THE GOLD STANDARD": "黄金标准",
+        "MIDNIGHT CRUISING": "午夜巡航",
+        "THE TAPE WEAR MIX": "磁带磨损合辑",
+        "VOLUME MAXERS": "音量拉满",
+        "THE B-SIDES": "B 面遗珠",
+        "SHUFFLE ROULETTE": "随机轮盘"
+      },
+      "smart_mix_subtitles": {
+        "THE RABBIT HOLE": "让你完全沉浸、从未按下切歌键的专注曲目。",
+        "ADRENALINE SPIKE": "你常开大音量快速畅听的高燃金曲。",
+        "WEEKEND WIND-DOWN": "最适合周末放松的惬意旋律。",
+        "HEAVY ROTATION": "让你百听不厌、停不下来的曲目。",
+        "DUSTED OFF": "静候重新发掘的尘封佳作。",
+        "THE GOLD STANDARD": "零跳过的殿堂级经典。",
+        "MIDNIGHT CRUISING": "陪伴你深夜独处时光的背景配乐。",
+        "THE TAPE WEAR MIX": "被你反复倒带重听最多的曲目。",
+        "VOLUME MAXERS": "必须把音量推到顶格才过瘾的歌。",
+        "THE B-SIDES": "你最爱专辑中尚未播放过的隐藏曲目。",
+        "SHUFFLE ROULETTE": "来自你个人档案库的随机精选。"
+      },
+      "track_modal": {
+        "title": "曲目选项",
+        "desc": "管理“{{track}}”的选项或将其添加到合辑。",
+        "new_mix_placeholder": "新合辑名称...",
+        "btn_create_add": "创建并添加",
+        "btn_cancel": "取消",
+        "btn_censor": "屏蔽{{media}}",
+        "censor_confirm_title": "屏蔽{{media}}",
+        "censor_confirm_msg": "确定要屏蔽“{{track}}”并将其移至隔离区吗？",
+        "censor_toast": "已屏蔽{{media}}",
+        "added_new_mix_toast": "已将“{{track}}”添加到新合辑",
+        "added_mix_toast": "已将“{{track}}”添加到 {{mix}}",
+        "remove_from_mix_title": "从合辑中移除",
+        "remove_confirm": "移除",
+        "acknowledge": "知道了"
+      },
+      "low_buffer": {
+        "title": "遥测缓冲不足",
+        "msg": "先多播放几盘磁带，帮我训练你的专属算法吧！（需要至少 5 首不同曲目、累计 30 分钟以上的收听时长）。"
+      },
+      "tape_snapped": {
+        "title": "磁带断裂",
+        "msg": "存储空间中找不到该文件。"
+      },
+      "empty_states": {
+        "no_mixes": "未找到合辑",
+        "no_results": "未找到结果",
+        "no_audio": "未找到音频",
+        "mix_desc_1": "点击专辑或艺术家档案中任意曲目旁的 ",
+        "mix_desc_badge": "三点菜单",
+        "mix_desc_2": " 图标，即可开始制作你的专属磁带合辑。",
+        "search_desc": "我翻遍了所有档案，但没找到你要的内容。",
+        "smart_mix_empty_scan": "我通过与你一起听歌来学习。先播放几首曲目让我了解你的心情，我就会开始为你压制专属合辑。",
+        "general_empty_scan": "这里太安静了。往设备存储里放些音频文件，我来帮你整理好。",
+        "run_scan_btn": "运行硬件扫描",
+        "smart_mix_train": "智能合辑基于你的收听历史生成。先播放几盘磁带来训练算法吧！",
+        "category_empty": "该分类下未找到音频文件。"
+      },
+      "hardware_labels": {
+        "search_placeholder": "搜索目录"
+      },
+      "restore_modal": {
+        "title": "正在建立本地存储...",
+        "message": "欢迎来到 Kasset Audio System。您是老用户吗？我可以检查云端是否有您之前备份的内存核心。\n\n我将查找以下内容：\n• 硬件配置与主题\n• 隔离区（已屏蔽的曲目/文件夹）\n• 自定义磁带合辑定义\n• DSP 播放遥测与历史记录\n\n⚠️ 警告：云端不会存储实际音频文件。您必须将本地音频文件放回此设备存储中，恢复的存档才能成功重新关联。",
+        "restore": "恢复",
+        "start_fresh": "全新开始"
+      },
+      "post_restore_modal": {
+        "title": "存档已恢复",
+        "message": "您的 KASSET 设置、隔离区及合辑已成功恢复。\n\n请前往“曲库”界面运行全局扫描或文件夹扫描，以重新关联您的本地音频文件。"
+      },
+      "intro_walkthrough": {
+        "step": "第 1 步，共 2 步",
+        "title": "初始化播放机",
+        "body": "点击下方的 [ SCAN ] 按钮，索引您设备中的所有音乐文件。\n\nKASSET 从不进行流媒体播放——它只读取您的本地存储。",
+        "hint": "▼ 扫描器就在下方 ▼",
+        "dismiss": "点击任意位置关闭"
+      },
+      "rack_walkthrough": {
+        "step": "第 2 步，共 2 步",
+        "title": "访问您的档案库",
+        "body": "扫描完成后，您的所有音频文件都将完成索引并准备就绪。\n\n从底部向上滑动以打开机架档案库，装入一盘磁带。",
+        "hint": "▲ 从播放机向上滑动 ▲",
+        "dismiss": "点击任意位置关闭"
+      }
+    },
+    "manual": {
+      "title": "用户手册与常见问题",
+      "close": "关闭并返回",
+      "prev_page": "◀ 上一页",
+      "next_page": "下一页 ▶",
+      "page_indicator": "第 {{current}} / {{total}} 页",
+      "pages": {
+        "welcome": {
+          "tab": "📼",
+          "title": "01：欢迎使用 KASSET",
+          "body": "感谢您获取 KASSET Audio System。本应用旨在重现复古实体音频播放器的触感与视觉体验。\n\nKASSET Audio System 秉持“本地优先”的音乐理念。我们尊重您的自主权：未经您的明确许可，KASSET 绝不会扫描或读取您的本地音频文件夹。我们不会将您的听歌习惯秘密回传至公司服务器，也不会用 AI 指挥您该听什么。\n\n这款播放器源于常识：只提供您真正需要的功能，绝无冗余。它不从互联网流式播放音乐，仅播放保存在您设备内置存储或 SD 卡中的本地音频文件。远离算法的喧嚣，KASSET Audio System 让您暂时断开网络连接，沉浸于您亲自收藏的音乐氛围中。扫描，装带，按下播放。"
+        },
+        "scanning": {
+          "tab": "🔍",
+          "title": "02：扫描您的设备",
+          "body": "播放音乐前，分区存储扫描器（FS DECK COUPLER）需要先为您的文件建立索引。这款强大的离线引擎可按您的偏好整理本地媒体，并支持稳定的后台扫描：处理大型曲库时，您可以启动扫描后安心最小化应用或关闭屏幕。\n\n1. 前往“曲库”标签页。\n2. 选择目标硬件：指定扫描位置（例如内置存储、外置 SD 卡或两者兼有）。\n3. 选择目录归类方式：\n    • 按文件夹扫描：如果您的文件缺少 ID3 元数据但文件夹整理得井井有条，此模式最为理想。它会根据文件路径提取信息。\n    ↳ Album/Artist/Song.mp3 将同时提取专辑与艺术家。\n    ↳ Album/Song.mp3 将仅提取专辑。\n    • 全局扫描：完全忽略文件夹结构，仅从音频文件本身内嵌的元数据（ID3 标签）中提取专辑与艺术家信息。\n    *（注意：在任一模式下，如果扫描器找不到专辑或艺术家名称，将分别自动归类为“UNKNOWN ALBUM”和“UNKNOWN ARTIST”。）*\n4. 点击“FS DECK COUPLER”下的扫描按钮。\n5. 如有提示，请授予存储权限。\n6. KASSET 将查找并整理所有受支持的音频文件。\n\n注意：仅在您向设备添加或删除文件时才需要重新运行扫描器。"
+        },
+        "hardware": {
+          "tab": "🎛",
+          "title": "03：硬件播放机",
+          "body": "主“播放机”标签页容纳着您当前启用的硬件播放器。根据您的配置，它可以是磁带机、CD 播放器或 MiniDisc 播放器。您的硬件选择同时影响视觉美学与 DSP（数字信号处理）特性。\n\n触控操作：\n• 舱门 / 弹出：点击舱门按钮可物理打开播放机并取出当前磁带或光盘。舱内为空时，您可以查看最近播放记录。\n• 控制键：使用机身下方的机械按键进行播放、暂停或切换上/下一曲。\n\n播放模块：\n• 沉浸模式（IMMRSV）：将硬件放大至全屏显示，隐藏周围界面，让您全神贯注地欣赏机械美学。\n• 随机播放（SHUF）[点唱机模式]：如同一台无限点唱机，持续打乱并循环播放当前视图下的曲目。开启后将覆盖所有队列路由（Q）设置。\n• 单曲循环（LOOP TRK）：锁定播放机，持续重复播放当前曲目。\n\n队列（Q）路由：\n在 KASSET 中，“队列”指当前装入播放机的艺术家、专辑、自定义合辑或智能合辑。这些路由模式决定队列播完后的动作：\n• Q-Stop：队列播放结束后完全停止。\n• Q-Repeat：自动从头重复播放当前队列。\n• Q-Next：自动装入并播放曲库中的下一个队列。\n• Q-Loop Next：顺序播放整个曲库，到达末尾后循环回到第一个队列。"
+        },
+        "smart_mix": {
+          "tab": "🧠",
+          "title": "04：智能合辑与自定义合辑",
+          "body": "智能合辑：\nKASSET 会学习您的收听偏好。累积足够的播放历史后，即可生成“智能合辑”——一份专为您的听歌习惯定制的算法精选。\n\n自定义合辑：\n点击曲库中任意曲目旁的三点图标（⋮），即可将其添加至自定义合辑。您可以随心创建任意数量的合辑，像真正的磁带合辑一样为它们命名。"
+        },
+        "badges": {
+          "tab": "🏅",
+          "title": "05：磁带发烧友与徽章",
+          "body": "在您使用 KASSET 的过程中，逻辑控制器会静默记录您对实体音乐的热爱。收藏徽章并非为了肝任务，而是对真实听歌习惯的自然嘉奖。具体指标处于隐藏状态，但硬件始终在注视着您：\n\n• 1 级 - HI-FI STARTER：旅程开始。启动播放机并开启您的收藏即可获得。\n• 2 级 - TAPE HEAD：授予持续享受实体风格媒体播放体验的用户。\n• 3 级 - GOLDEN EAR：深度聆听的见证。硬件认可您细腻而持久的听歌习惯。\n• 4 级 - MASTER TAPE：专为档案保管员保留。您已构建并反复探索了庞大的本地曲库。\n• 5 级 - AUDIOPHILE：绝对巅峰。唯有最执着的离线优先聆听者才能一睹这枚徽章的风采。"
+        },
+        "quarantine": {
+          "tab": "☣️",
+          "title": "06：隔离区",
+          "body": "并非设备上的每个音频文件都适合出现在您的音乐曲库中。隔离区允许您隔离特定音频，里面的所有内容均受设备锁保护。\n\n• 屏蔽单曲：在曲库中点击某首曲目旁的三点图标（⋮），选择“屏蔽”。\n• 屏蔽队列：您可以直接从曲库中屏蔽整个队列（如专辑或艺术家），确保这些曲目不再出现。\n• 屏蔽文件夹：如需彻底隐藏整个目录，请使用隔离区页面“已封存档案”标签页下的文件管理器。\n• 自动屏蔽：扫描器可智能识别并自动屏蔽常见的非音乐目录。\n• 解除屏蔽：在隔离区中，您可以查看已隔离的项目，并点击“解除屏蔽”或“解救”将其恢复回主曲库。\n\n隔离区内的项目将被 FS DECK COUPLER 完全忽略，绝不会播放。"
+        },
+        "remote_archive": {
+          "tab": "☁️",
+          "title": "07：远程存档",
+          "body": "您的播放统计、自定义合辑定义以及硬件配置弥足珍贵。远程存档可将您的 Kasset 内存核心安全保存至云端。\n\n• 保存存档：点击此按钮即可将当前应用状态（包括配置、徽章与自定义合辑定义）安全上传至您自己的 Google Drive，无需向任何人付费，也无需信任其他第三方公司。\n• 读取存档：点击此按钮可将此前保存的内存核心从云端拉取回您的设备。\n\n全新安装：在重新安装后首次打开 KASSET 时，系统会自动提示“读取存档”选项，助您无缝恢复之前的设置。\n\n注意：KASSET 绝不会上传您的实际音频文件。远程存档仅存储您的元数据与偏好设置。"
+        },
+        "companion": {
+          "tab": "🤖",
+          "title": "08：KAS 伴侣与无障碍",
+          "body": "KAS 伴侣是一款内置的感知型逻辑控制器，会观察您的听歌习惯与系统状态，并提供实时互动反馈。\n\n伴侣功能：\n• 互动反馈：当检测到执着循环单曲、连续快速切歌、过高的危险音量、深夜聆听或接通外部电源时，伴侣会偶尔发出提示。\n• 操作提示：长按播放机上的大多数硬件按键，伴侣就会为您讲解其功能。\n\n无障碍集成：\n• KASSET 深度集成设备的原生无障碍设置。\n• 屏幕阅读器：伴侣会自动检测屏幕阅读器（如 VoiceOver 或 TalkBack），并优化交互导航体验。\n• 减弱动态效果：若您在系统中开启了该选项，KASSET 将自动禁用界面动画以尊重您的偏好。"
+        },
+        "pro": {
+          "tab": "⚡",
+          "title": "09：LIFETIME PRO 升级",
+          "body": "KASSET 可免费使用，而 PRO 模块将解锁终极离线聆听体验：\n\n• 无广告体验：移除所有赞助打断，享受纯粹的离线聆听。\n• 硬件播放机身：解锁更多经典播放器（CD、MiniDisc）。\n• 高级主题：解锁专属外观，包括“Classic”与“Dark”主题。\n\n支持独立开发，释放系统的全部潜能。"
+        },
+        "marketplace": {
+          "tab": "🛒",
+          "title": "10：主题商店",
+          "body": "KASSET 内置标准视觉方案，而主题商店则提供直连通道，助您获取独家定制外观。\n\n• 独立美学主题：商店提供定制配色（如霓虹流光或翠玉静谧），彻底重塑硬件的灯光氛围与数字点缀。\n• 一次购买安全同步：主题单独购买并永久绑定您的账号。同步完成后即可完全离线使用。\n• PRO 升级与主题商店的区别：LIFETIME PRO 升级解锁核心硬件（CD/MD 播放器）及一套内置高级主题；主题商店则提供可按需单独选购的独立外观。\n\n如需浏览可用美学套装，请前往“设置”标签页并打开“主题商店”。"
+        },
+        "hardware_catalog": {
+          "tab": "📻",
+          "title": "11：KASSET 装备与硬件",
+          "body": "KASSET 装备与硬件是我们为您精选推荐的实体周边与音频配件目录。\n\n• 联盟链接：目录中的商品通过联盟计划链接。如果您选择通过这些链接购买实体商品，在不增加您任何额外费用的前提下，将直接支持 KASSET 的持续开发。\n• 精选装备：我们仅收录符合 KASSET 纯粹、离线优先、高保真理念的商品（例如 DAC、耳机及限定周边）。\n• 外部商家：请注意，这些实体商品由第三方零售商直接销售与发货，而非 KASSET 官方直营。\n\n如需浏览我们推荐的实体好物，请前往“设置”标签页并打开“KASSET 装备与硬件”。"
+        },
+        "faq1": {
+          "tab": "❓",
+          "title": "10：常见问题与排查",
+          "body": "问：为什么我的音乐没有显示？\n答：出于最高级别的离线安全性与性能考量，KASSET 仅读取实际存储在您设备本地的音频文件。请确认您的曲目已完整下载至“Music”或“Downloads”等标准目录。\n\n如果文件已下载但扫描后依然未显示，可能是 KASSET 内置的 KAS 引擎主动进行了干预。作为智能屏蔽功能的一部分，特定文件夹或音频文件可能会被自动拦截并放入隔离区，以避免非音乐音频混入曲库。您始终拥有完全控制权——可随时在“设置”菜单中查看并解除屏蔽。\n\n（注意：KASSET 有意跳过现代流媒体服务中受 DRM 加密的文件，以保持纯粹无损的音频播放体验。）\n\n问：应用耗电较快怎么办？\n答：KASSET 已做深度优化，但播放高解析度无损音频文件（如 FLAC）确实比普通 MP3 需要更多 CPU 算力。\n\n问：为什么缺少专辑封面？\n答：为严格保持离线特性，KASSET 直接从音频文件内嵌的元数据（ID3 标签）中提取封面。如果缺少封面，请检查文件标签是否完整。\n\n此外，为了还原模拟时代纯粹无干扰的沉浸感，默认的 80 年代磁带机身刻意禁用了封面渲染。这是一项专为呈现原汁原味复古美学而设计的特性。\n\n对于需要查看视觉封面的发烧友，您可以解锁 KASSET LIFETIME PRO 升级模块以部署光学硬件：升级后将解锁 90 年代 CD 播放器（播放机与档案库均支持完整封面显示）以及 92 MiniDisc 播放器（支持在档案库中索引高清封面）。"
+        },
+        "faq2": {
+          "tab": "🔧",
+          "title": "11：更多常见问题",
+          "body": "问：如何切换应用主题与机身？\n答：在 KASSET 中，“视觉主题”与“硬件机身”是两个完全独立的组件。“主题”调整界面的色彩分级与视觉美学，而“机身”则真正切换核心音频播放器（例如从 80 年代磁带机切换为 90 年代 CD 播放器或 92 MD 播放器）。\n\n如需调整配色，请前往“设置”标签页打开“视觉主题”配置。\n如需更换硬件设备，请前往“设置”标签页打开“硬件机身”配置。\n\n问：可以备份我的播放列表吗？\n答：可以，并且遵循严格的隐私边界。远程存档会将您的 KASSET 内存核心——包括配置、听歌统计、KASSET 系统版本及自定义播放列表定义——安全备份至您个人的 Google Drive。\n\n为了保护您的隐私，KASSET 绝不会备份或上传您设备上的实际音频文件。\n\n如需管理内存核心，请前往“设置”标签页并找到“远程存档”区域。点击“保存存档”上传当前状态，或点击“读取存档”取回此前保存的配置。\n\n问：支持哪些音频格式？\n答：我们的 FS Deck Coupler 高度兼容绝大多数离线音频标准。目前扫描器支持索引并播放以下本地文件格式：MP3、M4A、WAV、FLAC、AAC、MP4、ALAC、OGG 与 OPUS。\n\n问：我购买了 PRO 模块/主题，但它们又变回锁定状态了，如何恢复购买？\n答：如果您重新安装了应用或更换了新设备，您的购买记录依然安全。请前往“设置”标签页，点击“LIFETIME PRO 升级”或“视觉主题”，然后点击“恢复购买”按钮即可解锁。\n\n（注意：从 Google Drive 恢复远程存档仅恢复应用设置和播放列表定义，不会恢复购买记录。请务必使用“恢复购买”按钮来找回您的 App Store / Google Play 购买内容。）"
+        },
+        "back_cover": {
+          "tab": "🏁",
+          "tag": "收藏家版",
+          "title": "12：收藏家版认证印章",
+          "seal_ribbon": "KASSET 档案典藏版",
+          "seal_title": "KASSET AUDIO SYSTEM",
+          "seal_model": "型号：KAS-92 • 规格版本 1.0",
+          "seal_sections": "已阅章节：11 / 11",
+          "seal_edition": "版本：KAS-92 • 离线版",
+          "body": "感谢您阅读 KASSET Audio System 文档。\n\n全部 11 个手册章节、音频解码器与播放硬件均已校准完毕，随时准备迎接您的曲库。断开算法喧嚣，装入您最爱的专辑，尽情享受纯粹、无打扰的离线聆听吧。"
+        }
+      },
+      "subtitle": "KASSET · 系统文档"
+    },
+    "diagnostic": {
+      "title": "系统诊断",
+      "boot_seq": {
+        "init": "> 正在唤醒...",
+        "calibrating": "> 正在检查内存库...",
+        "handshake": "> 正在建立安全握手...",
+        "done": "> 我已就绪。",
+        "waking": "> 正在唤醒...",
+        "checking_banks": "> 正在检查内存库...",
+        "ready": "> 我已就绪。"
+      },
+      "ghost": {
+        "service_title": "运行记录（不间断）",
+        "sectors": "已收听独立音频文件：{{count}}",
+        "total_plays": "累计记录播放次数：{{count}}",
+        "theme_found": "发现隐藏主题包",
+        "encrypted": "已加密",
+        "delivered": "已投递",
+        "all_packages": "ALL_PACKAGES",
+        "decrypting": "> 正在将原始数据解密至 GUI_RENDER...",
+        "runtime": "累计运行时长：{{hours}} 小时 {{minutes}} 分"
+      },
+      "unlock_seq": {
+        "admin": "> 管理员覆盖指令已接受。",
+        "unlocked": "> 诊断模式已解锁。",
+        "detected": "> 检测到隐藏主题包：{{label}}"
+      },
+      "shutdown_seq": {
+        "terminating": "> 正在终止诊断会话...",
+        "clearing": "> 正在使内存寄存器进入休眠...",
+        "unmounting": "> 正在卸载硬件...",
+        "powering_down": "> 正在断开连接。再见。"
+      },
+      "badges": {
+        "tier1": "HI-FI STARTER",
+        "tier2": "TAPE HEAD",
+        "tier3": "GOLDEN EAR",
+        "tier4": "MASTER TAPE",
+        "tier5": "AUDIOPHILE"
+      },
+      "ui": {
+        "claimed_themes": "[✓] 已领取 {{count}} 个隐藏主题包",
+        "claim_btn": "[ 领取主题包 ]",
+        "downloading": "> 正在下载 {{label}}_SKIN.pkg...",
+        "installed": "> 已安装。",
+        "new_theme_avail": "新主题已在设置中可用",
+        "shutdown_btn": "[ 关闭诊断 ]"
+      }
+    },
+    "about": {
+      "title": "关于 KASSET",
+      "subtitle": "系统信息与支持",
+      "manifesto": "Kasset Audio System。专为触觉反馈与声学精准而打造，架起机械传送装置黄金时代与现代数字高保真之间的桥梁。",
+      "system_build": {
+        "title": "系统版本",
+        "version": "KASSET AUDIO SYSTEM v{{version}}",
+        "build": "构建修订号 {{build}}",
+        "developer": "由 Kasset Digital 设计"
+      },
+      "support": {
+        "title": "社区与支持",
+        "youtube_title": "Kasset Digital YouTube",
+        "youtube_sub": "沉浸式视频故事与系列",
+        "ig_title": "Kasset Digital Instagram",
+        "ig_sub": "关注 @kassetdigital",
+        "fb_title": "Kasset Digital Facebook",
+        "fb_sub": "在 Facebook 关注我们",
+        "reddit_title": "Kasset Digital Reddit 社区",
+        "reddit_sub": "r/KassetDigital 加入社区！",
+        "kofi_title": "支持开发者",
+        "kofi_sub": "在 Ko-fi 请我喝杯咖啡",
+        "warranty_title": "联系支持",
+        "warranty_sub": "{{supportEmail}}",
+        "privacy_title": "隐私政策",
+        "privacy_sub": "阅读我们的数据政策",
+        "terms_title": "服务条款",
+        "terms_sub": "阅读我们的服务条款与退款政策"
+      },
+      "legal": {
+        "copyright": "© {{year}} Kasset Digital.",
+        "simulated": "所有机械部件均为软件模拟。"
+      },
+      "easter_egg": {
+        "title": "诊断模式",
+        "message": "机械驱动限制已解除。（彩蛋已解锁！）",
+        "btn_ack": "确认",
+        "btn_close": "关闭"
+      }
+    },
+    "privacy": {
+      "title": "数据与隐私",
+      "subtitle": "本地优先隐私保护",
+      "error_title": "无法定位安全政策节点。",
+      "error_sub": "请检查上行链路或稍后重试。"
+    },
+    "badges": {
+      "title": "我的徽章",
+      "subtitle": "成就与里程碑",
+      "empty_state": "继续聆听更多音乐，解锁您的第一枚徽章！",
+      "detail_modal": {
+        "share": "分享",
+        "close": "关闭",
+        "milestone_stats": "里程碑统计",
+        "delta_tracks": "解锁所需曲目数",
+        "delta_albums": "解锁所需专辑数",
+        "delta_artists": "解锁所需艺术家数",
+        "delta_time": "解锁所需听歌时长",
+        "total_stats": "总进度",
+        "total_tracks": "曲目总数",
+        "total_albums": "专辑总数",
+        "total_artists": "艺术家总数",
+        "total_time": "累计播放时长",
+        "favorites": "最爱榜单",
+        "top_track": "最爱曲目",
+        "top_album": "最爱专辑",
+        "top_artist": "最爱艺术家",
+        "unknown": "未知",
+        "till_date": "至今"
+      }
+    },
+    "quarantine_screen": {
+      "title": "隔离区",
+      "subtitle": "受限访问",
+      "tape_names": {
+        "md": "已屏蔽 MD",
+        "cd": "已屏蔽 CD",
+        "tape": "已屏蔽磁带"
+      },
+      "rescue_track": {
+        "title": "恢复曲目",
+        "message": "要把这首放回来吗？我会立刻将它恢复到主曲库中。",
+        "confirm": "恢复"
+      },
+      "break_seal": {
+        "title": "解除封存",
+        "message": "确定要解锁此文件夹并扫描其中的内容吗？",
+        "confirm": "解除封存"
+      },
+      "rescue_group": {
+        "title_artist": "恢复艺术家",
+        "title_album": "恢复专辑",
+        "msg_artist": "要把这些都放回来吗？我会将“{{group}}”的全部 {{count}} 首曲目恢复到主曲库中。",
+        "msg_album": "要把这些都放回来吗？我会将“{{group}}”的全部 {{count}} 首曲目恢复到主曲库中。",
+        "confirm": "全部恢复"
+      },
+      "tabs": {
+        "sealed_archives": "已封存档案 ({{count}})"
+      },
+      "filters": {
+        "group_artist": "按艺术家分组",
+        "group_album": "按专辑分组"
+      },
+      "empty_states": {
+        "no_tracks": "暂无已屏蔽曲目",
+        "no_archives": "暂无已封存档案"
+      },
+      "track_item": {
+        "track": "首曲目",
+        "tracks": "首曲目",
+        "unknown_album": "未知专辑",
+        "unknown_artist": "未知艺术家",
+        "auto_intercept": "自动拦截：{{reason}}",
+        "user_censored": "用户手动屏蔽",
+        "btn_rescue": "恢复"
+      },
+      "folder_item": {
+        "btn_seal_new": "封存新目录",
+        "btn_break_seal": "解除封存",
+        "manual_reason": "用户手动封存"
+      }
+    },
+    "hardware_catalog": {
+      "title": "装备与硬件",
+      "subtitle": "邮购电子产品与周边",
+      "intro": "用精选复古设备、高保真 DAC、模拟音频配件及独家周边，升级您的实体聆听体验。",
+      "loading": "正在连接邮购服务器...",
+      "btn_order": "查看当前价格 ↗",
+      "disclaimer": "免责声明：Kasset 参与了外部联盟推广计划。通过这些链接产生的符合条件的购买可能会为我们带来佣金，但不会增加您的任何额外费用。",
+      "empty_title": "目录离线",
+      "empty_sub": "我们正在遴选新的实体商品，请稍后再来查看。"
+    },
+    "terms": {
+      "title": "服务条款与退款政策",
+      "subtitle": "法律协议",
+      "error_title": "PAGE_NOT_FOUND",
+      "error_sub": "请检查您的网络连接后重试。"
+    }
+  },
+  "common": {
+    "ok": "确定",
+    "cancel": "取消",
+    "confirm": "确认",
+    "sponsored": "赞助内容",
+    "unlock_ad_free_dsp": "解锁无广告 DSP",
+    "back": "返回",
+    "error": "错误",
+    "success": "成功",
+    "media": {
+      "tape": "磁带",
+      "md": "MD",
+      "cd": "CD",
+      "dir": "目录"
+    },
+    "loader": {
+      "ad_uplink": "正在建立安全上行链路"
+    },
+    "never": "从未"
+  },
+  "components": {
+    "notification_modal": {
+      "inbox": "收件箱",
+      "clear": "清空",
+      "all_caught_up": "全部已读！",
+      "no_new_notifications": "您暂无新通知。"
+    },
+    "file_browser": {
+      "title": "目录浏览器",
+      "select_drive": "选择存储驱动器",
+      "internal_storage_path": "INTERNAL_STORAGE",
+      "scanning": "扫描中...",
+      "access_denied": "访问被拒绝或文件夹无法读取",
+      "go_up": ".. (返回上级)",
+      "internal_storage": "内置存储",
+      "sd_card": "SD 卡 ({{name}})",
+      "dir_empty": "目录为空",
+      "btn_seal": "封存"
+    },
+    "sticker_unlock_modal": {
+      "title": "新徽章已解锁",
+      "subtitle": "你已经积累了相当可观的听歌时长。这枚新徽章已贴到你的播放机上——快去秀出你的模拟发烧资历吧。",
+      "showcase": "展示",
+      "sweet": "太棒了"
+    },
+    "tabs": {
+      "deck": "播放机",
+      "library": "曲库",
+      "settings": "设置"
+    },
+    "pro_upsell": {
+      "offline": "离线",
+      "no_purchases_found": "未找到购买记录。请确认您登录的是购买时使用的原 Google Play 账号。",
+      "purchase_failed_title": "购买失败",
+      "context_promo_tape": "厌倦了推广磁带塞满档案库？升级即可将推广磁带永久清除出您的机架。",
+      "context_sticker": "别让商业贴纸破坏您精致的复古设备。升级即可永久撕掉它们。",
+      "context_dsp": "为智能合辑解锁无广告、无限次的本地 DSP 协处理能力。",
+      "context_settings_expansion": "安装 Pro 硬件扩展模块，解锁全部高级功能、无广告聆听及专属硬件主题。",
+      "context_default": "选择 Kasset LIFETIME PRO 升级，畅享终极无广告复古体验。",
+      "feature1": "• 无广告纯粹体验",
+      "feature2": "• 解锁硬件播放机身（CD、MiniDisc）",
+      "feature3": "• 解锁高级主题（“Classic”与“Dark”）",
+      "feature4": "• 支持独立开发者",
+      "cta_button": "立即解锁 - {{price}}",
+      "restore_btn": "恢复购买",
+      "billing_error": "计费上行链路不可用，请联网以解锁 Pro 功能。",
+      "store_unavailable": "商店暂不可用，请稍后再试。",
+      "success_title": "LIFETIME PRO 已激活",
+      "success_message": "欢迎加入 Pro 级别。所有硬件模块、主题及无广告播放现已全部解锁。",
+      "lets_go": "开始体验  →",
+      "purchase_pending": "您的付款正在处理中，结算完成后将自动激活您的购买内容。"
+    },
+    "badge_share_card": {
+      "title": "{{topArtist}} 的核心听众",
+      "subtitle": "我在 KASSET 累计聆听 {{totalTracks}} 首曲目、共 {{totalHours}} 小时，解锁了 {{badgeTitle}} 里程碑。",
+      "unknown_artist": "未知艺术家"
+    },
+    "language_selector": {
+      "fetching": "正在获取语言列表...",
+      "retry": "重试连接",
+      "cloud": "云端",
+      "downloaded": "（已下载）",
+      "close": "关闭",
+      "offline_error": "上行链路不可用，无法连接至语言服务器。",
+      "uplink_failed": "连接失败",
+      "download_failed": "下载失败",
+      "refresh_success": "语言更新成功"
+    },
+    "force_update": {
+      "title": "需要更新",
+      "message": "需要更新 — 有可用的应用新版本",
+      "subtext": "必须更新软件才能继续使用 KASSET，请前往应用商店更新。",
+      "button": "立即更新"
+    },
+    "error_boundary": {
+      "title": "系统故障",
+      "message": "界面遇到意外错误，但磁带播放应不会中断。",
+      "restart": "重启界面"
+    },
+    "system": {
+      "uplink_unavailable": "上行链路不可用，无法建立连接。"
+    },
+    "monetization": {
+      "disclaimer_prefix": "购买即表示您同意我们的",
+      "disclaimer_terms": "服务条款（含退款政策）",
+      "disclaimer_and": "与",
+      "disclaimer_privacy": "隐私政策"
+    }
+  },
+  "a11y": {
+    "play_pause": "播放或暂停当前曲目",
+    "next_track": "跳至下一曲",
+    "prev_track": "跳回上一曲",
+    "open_menu": "打开曲目选项菜单",
+    "censor_track": "屏蔽此曲目并移至隔离区",
+    "add_to_mix": "将此曲目添加到当前合辑",
+    "toggle_setting": "切换设置",
+    "hardware_deck": "硬件磁带机可视化界面",
+    "playback_context": "当前正在播放 {{mode}} {{query}}，第 {{current}} / {{total}} 首。"
+  },
+  "kas": {
+    "last_track": "这已是播放列表的最后一首曲目。",
+    "dislike_reaction": "不合胃口？不妨换一盘合辑磁带试试。",
+    "obsession_reaction": "你真的很喜欢这一首。我已经记下来，会纳入你的智能合辑。",
+    "power_mode_reaction": "检测到已接通交流电源。正在解除全部硬件性能限制。",
+    "volume_surge_reaction": "检测到你将输出音量推到了顶点，注意保护听力。",
+    "late_night_reaction": "注意到现在已经很晚了，我正在调整播放参数以带来更佳的专注体验。",
+    "censor_regret_reaction": "改变主意了吗？我正在将此曲目恢复回活跃内存。",
+    "companion_enabled_reaction": "我已上线并开始观察。发现任何异常状况我都会通知你。",
+    "uploading_core": "> 正在将我的配置、隔离档案与磁带合辑上传至云端...",
+    "downloading_core": "> 正在同步你过往的配置、隔离档案与磁带合辑...",
+    "screen_reader_reaction": "检测到屏幕阅读器，正在为语音反馈优化界面。",
+    "reduce_motion_reaction": "我将尽量减少界面过渡动画，以配合你的动态效果偏好。",
+    "explain_play_pause": "此按钮用于控制磁带机的音频播放与暂停。",
+    "explain_next_track": "此按钮将磁带机构推进至下一首音频曲目。",
+    "explain_prev_track": "此按钮将磁带机构倒回至曲目开头。",
+    "explain_hardware_deck": "这是我的实体机身外壳，除了看起来很酷之外没有其他功能。",
+    "explain_menu": "打开当前曲目的上下文菜单，可将它加入合辑或屏蔽。",
+    "tooltip_latch": "点击物理弹出当前队列并查看最近播放记录。",
+    "tooltip_immrsv": "点击将硬件界面扩展至充满整个屏幕。",
+    "tooltip_eject": "点击弹出当前光盘或磁带。",
+    "tooltip_shuf": "切换随机播放模式。开启后我将随机打乱播放顺序。",
+    "tooltip_loop": "切换单曲循环模式。开启后我将无限重复此曲目。",
+    "tooltip_queue_routing": "队列路由：控制当前磁带或合辑播完后的下一步动作。",
+    "tooltip_play": "点击启动马达并开始播放。",
+    "tooltip_pause": "点击暂停马达运转。",
+    "tooltip_stop": "点击完全停止播放。",
+    "tooltip_prev": "点击跳回上一首曲目。",
+    "tooltip_rew": "按住可在当前曲目中快退。",
+    "tooltip_fwd": "按住可在当前曲目中快进。",
+    "tooltip_next": "点击跳至下一首曲目。",
+    "shuffle_search_reaction": "正在随机播放你最近搜索到的 {{count}} 首曲目。",
+    "shuffle_single_track": "随机播放一首歌没什么效果，你依然锁定在刚才的搜索结果中。",
+    "repeat_search_reaction": "正在循环播放你最近搜索到的 {{count}} 首曲目。",
+    "qnext_search_reaction": "队列路由将依次播放你最近的搜索结果。",
+    "qnext_loop_search_reaction": "队列路由将持续循环播放你最近的搜索结果。",
+    "qstop_search_reaction": "播完最近的搜索结果后将完全停止播放。",
+    "loop_search_reaction": "正在单曲循环你最近搜索中的这首曲目。"
+  },
+  "playback_errors": {
+    "too_many_corrupt": "损坏文件过多，正在停止播放。",
+    "drive_disconnected": "存储驱动器已断开连接或文件已移动。",
+    "drive_disconnected_toast": "已跳过 {{count}} 首曲目：驱动器已断开",
+    "drive_disconnected_toast_single": "驱动器已断开或文件已移动。",
+    "files_corrupted": "多个音频文件已损坏。",
+    "files_corrupted_toast": "已跳过 {{count}} 首曲目：文件已损坏",
+    "files_corrupted_toast_single": "音频文件已损坏，正在跳过...",
+    "files_unavailable": "多首曲目不可用或已损坏。",
+    "files_unavailable_toast": "已跳过 {{count}} 首曲目：文件不可用",
+    "file_not_found": "找不到“{{title}}”对应的文件。",
+    "file_appears_corrupt": "“{{title}}”对应的文件似乎已损坏。",
+    "track_skipped": "已跳过曲目",
+    "tracks_skipped_plural": "已跳过 {{count}} 首曲目",
+    "track_quarantined": "曲目已隔离",
+    "tracks_quarantined_plural": "已隔离 {{count}} 首曲目",
+    "track_unavailable": "曲目不可用",
+    "tracks_unavailable_plural": "{{count}} 首曲目不可用"
+  },
+  "errors": {
+    "err_missing_data": "缺少购买数据。",
+    "err_ios_unimplemented": "服务器尚未配置 iOS 购买功能。",
+    "err_invalid_receipt": "购买凭据无效。",
+    "err_purchase_unverified": "无法验证购买。",
+    "err_purchase_refunded": "此购买已退款并从您的账号中移除；请在几分钟后重试购买。",
+    "err_theme_not_found": "安全存储中未找到主题数据。",
+    "err_storage_fetch_failed": "获取安全主题数据失败。",
+    "err_already_owned": "您已购买此内容。请点击“恢复购买”以解锁。",
+    "err_store_unavailable": "商店暂不可用，请稍后再试。"
+  }
+}
